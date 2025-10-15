@@ -1,0 +1,41 @@
+.cardOutlineRounded{
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:16px;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease-in-out;
+    img{
+        width: 50px;
+    }
+    &.card-white{
+        color: $success-100;
+        background-color: white;
+        border:1px solid $primary-100;
+    }
+   &.card-white::before{
+    content: "";
+    position: absolute;
+    background-color: $primary-100;
+    top:0px;
+    right:0px;
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s ease-in-out;
+    clip-path: polygon(0 0, 100% 0, 100% 100%);
+   }
+   &:hover{
+    transform: scale(1.048);
+    border: 0px;
+   }
+   &:hover::before {
+    background-color:$success-200;
+      transform:translate(-25%, 25%);
+    }
+
+
+}

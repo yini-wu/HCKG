@@ -1,0 +1,68 @@
+.btnOutlineRounded{
+    border-radius: 10px;
+    padding: 10px 16px;
+    width: 100%;
+    margin: 4px;
+    gap:12px;
+    display: flex;
+    justify-content: center;
+
+    &.btn-badge{
+        border: 1px solid $primary-100;
+        background-color: white;
+        box-shadow: 1px 4px 0px 0px #1F49660D;
+        width: auto;
+        padding: 6px 8px;
+    }
+
+    &.btn-primary-100{
+        border: 1px solid $primary-100;
+        color: $primary-100;
+        background-color: white;
+        transition: all 0.2s ease;
+        &:hover,&.current{
+          transform: translateY(4px); 
+          box-shadow: 0px 1px 2px 0px #0000001A;
+        }
+    }
+    &.btn-special-100{
+        background-color: white;
+        border: 1px solid $special-100;
+        color: $special-100;
+    }
+    &.btn-success-100{
+        background-color: white;
+        border: 1px solid $success-100;
+        color: $success-100;
+    }
+    &.btn-black{
+        border: 1px solid black;
+        color: black;
+        background-color: white;
+        transition: all 0.2s ease;
+        &:hover,&.current{
+            background-color: $gray-200;
+        }
+    }
+    &.btn-success-200{
+        border:1px solid $success-200;
+        color: $success-200;
+        background-color: white;
+        width: auto;
+        transition: all 0.2s ease;
+        &:hover,&.current{
+          transform: translateY(4px); 
+        }
+    }
+    &.btn-success-300{
+        border:1px solid $success-300;
+        color: $success-300;
+        background-color: white;
+        width: auto;
+        transition: all 0.2s ease;
+        &:hover,&.current{
+          transform: translateY(4px); 
+        }
+    }
+
+}

@@ -1,0 +1,39 @@
+.btnPill{
+    border-radius: 100px;
+    padding: 12px 30px;
+    font-size: 1.125rem;
+    &.btn-primary-100{
+        background-color: $primary-100;
+        color: white;
+        box-shadow: 0px 6px 10px 0px #0000001A;
+        border: 0px;
+        transition: all 0.2s ease;
+    }
+    &.btn-success-200{
+        background-color: $success-200;
+        color: white;
+        box-shadow: 0px 6px 10px 0px #0000001A;
+        border: 0px;
+        transition: all 0.2s ease;
+    }
+    &.btn-white{
+        color:$success-100;
+        background-color: white;
+        transition: all 0.2s ease;
+        box-shadow: 0px 6px 10px 0px #0000001A;
+    }
+    &.btn-success-200:active,&.btn-success-200:hover,&.btn-primary-100:active,&.btn-primary-100:hover,&.btn-white:active,&.btn-white:hover {
+      transform: translateY(4px); 
+      box-shadow: 0px 1px 2px 0px #0000001A;
+    }
+    &.btn-special-200{
+        background-color: $special-200;
+        color: $success-100;
+        width: 100%;
+        transition: all 0.2s ease;
+    }
+    &.btn-special-200:hover{
+        background-color:#D4E9FA;
+    }
+
+}
