@@ -76,11 +76,13 @@ document.addEventListener("DOMContentLoaded", function () {
       });
 
       // 切換
-      function activateTab($tab) {
+      function activateTab($tab, shouldFocus = true) {
         var targetId = $tab.attr('aria-controls');
 
         $tabs.attr('tabindex', '-1').attr('aria-selected', 'false').removeClass('current');
-        $tab.attr('tabindex', '0').attr('aria-selected', 'true').addClass('current').focus();
+        $tab.attr('tabindex', '0').attr('aria-selected', 'true').addClass('current');
+
+        if (shouldFocus) $tab.focus();
 
         $panels.removeClass('current').hide().attr('hidden', true);
         if (targetId) {
@@ -92,18 +94,18 @@ document.addEventListener("DOMContentLoaded", function () {
 
       // 解除舊事件（避免重複綁）再綁新的
       $tabs.off('.tabs')
-        .on('click.tabs', function () { activateTab($(this)); })
+        .on('click.tabs', function () { activateTab($(this),true); })
         .on('keydown.tabs', function (e) {
           var index = $tabs.index(this);
-          if (e.key === 'ArrowRight') { e.preventDefault(); activateTab($tabs.eq((index + 1) % $tabs.length)); }
-          else if (e.key === 'ArrowLeft') { e.preventDefault(); activateTab($tabs.eq((index - 1 + $tabs.length) % $tabs.length)); }
-          else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activateTab($(this)); }
+          if (e.key === 'ArrowRight') { e.preventDefault(); activateTab($tabs.eq((index + 1) % $tabs.length),true); }
+          else if (e.key === 'ArrowLeft') { e.preventDefault(); activateTab($tabs.eq((index - 1 + $tabs.length) % $tabs.length),true); }
+          else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activateTab($(this),true); }
         });
 
-      // 初始狀態：若已有 aria-selected=true 的 tab，優先啟用；否則啟用第一個
+      // 初始狀態不要自動focus
       var $initTab = $tabs.filter('[aria-selected="true"]').first();
       if (!$initTab.length) $initTab = $tabs.eq(0);
-      activateTab($initTab);
+      activateTab($initTab,false);
     });
   });
 })(jQuery);
