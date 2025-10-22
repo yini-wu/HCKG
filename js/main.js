@@ -44,7 +44,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // 找不到
     return $();
   }
-
+   
   $(function () {
     $('.tabNav').each(function (groupIndex) {
       var $nav = $(this);
@@ -81,8 +81,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
         $tabs.attr('tabindex', '-1').attr('aria-selected', 'false').removeClass('current');
         $tab.attr('tabindex', '0').attr('aria-selected', 'true').addClass('current');
-
-        if (shouldFocus) $tab.focus();
+        if (shouldFocus) {
+          $tab.focus();
+        }
 
         $panels.removeClass('current').hide().attr('hidden', true);
         if (targetId) {
@@ -102,10 +103,10 @@ document.addEventListener("DOMContentLoaded", function () {
           else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activateTab($(this),true); }
         });
 
-      // 初始狀態不要自動focus
+      // 初始化時不要自動 focus
       var $initTab = $tabs.filter('[aria-selected="true"]').first();
       if (!$initTab.length) $initTab = $tabs.eq(0);
-      activateTab($initTab,false);
+      activateTab($initTab, false);
     });
   });
 })(jQuery);
@@ -113,17 +114,25 @@ document.addEventListener("DOMContentLoaded", function () {
 //--- 鑑定評估作業表單下一步上一步等等切換--- 
 $(function () {
   // 下一步
-  $('.nextBtn').on('click', function () {
+    $('.nextBtn').on('click', function () {
     var $currentTab = $('.tabNav [aria-selected="true"]'); // 找目前的 tab
     var $tabs = $currentTab.closest('.tabNav').find('[role="tab"]');
     var index = $tabs.index($currentTab);
-    var $panel = $('#' + $currentTab.attr('aria-controls'));
-
-    if (validatePanel($panel)) {
-      if (index < $tabs.length - 1) {
-        $tabs.eq(index + 1).trigger('click'); // 用 click 呼叫 activateTab
+      var $panel = $('#' + $currentTab.attr('aria-controls'));
+      var status = $("#completed").prop('checked');
+      
+      if (status == 1) {
+          if (validatePanel($panel)) {
+              if (index < $tabs.length - 1) {
+                  $tabs.eq(index + 1).trigger('click'); // 用 click 呼叫 activateTab
+              }
+          }
+      } else {
+          if (index < $tabs.length - 1) {
+              $tabs.eq(index + 1).trigger('click'); // 用 click 呼叫 activateTab
+          }
       }
-    }
+   
   });
 
   // 上一步
@@ -152,7 +161,8 @@ function validatePanel($panel) {
     if (!$el.val()) {
       valid = false;
       $el.addClass('is-invalid').attr('aria-invalid', 'true')
-        .after('<div class="invalid-feedback">請填寫此欄位</div>');
+            .after('<div class="invalid-feedback">請填寫此欄位</div>');
+        $el.focus();
     }
   });
 
@@ -303,81 +313,106 @@ function validatePanel($panel) {
         });
 
   // --- 審查調整為跳出 --- 
-  const sections = document.querySelectorAll('.review-section');
+  //const sections = document.querySelectorAll('.review-section');
 
-  sections.forEach(section => {
-    const radios = section.querySelectorAll('.toggle-review');
-    const reviewInputs = section.querySelector('.review-inputs');
+  //sections.forEach(section => {
+  //  const radios = section.querySelectorAll('.toggle-review');
+  //    const reviewInputs = section.querySelector('.review-inputs');
+  //  radios.forEach(radio => {
+  //    radio.addEventListener('change', function () {
+  //        if (this.value == 'False') {
+  //        reviewInputs.classList.remove('d-none');
+  //      } else {
+  //        reviewInputs.classList.add('d-none');
+  //      }
+  //    });
+  //  });
+  //});
+    const sections = document.querySelectorAll('.review-section');
 
-    radios.forEach(radio => {
-      radio.addEventListener('change', function () {
-        if (this.value === 'adjust') {
-          reviewInputs.classList.remove('d-none');
+    sections.forEach(function (section) {
+        const radios = section.querySelectorAll('.toggle-review');
+        const reviewInputs = section.querySelector('.review-inputs');
+        radios.forEach(function (radio) {
+            radio.addEventListener('change', function () {
+                if (this.value == 'False') {
+                    reviewInputs.classList.remove('d-none');
+                } else {
+                    reviewInputs.classList.add('d-none');
+                }
+            });
+        });
+
+        // 頁面載入時自動判斷
+        const checkedRadio = section.querySelector('.toggle-review:checked');
+        if (checkedRadio && checkedRadio.value == 'False') {
+            reviewInputs.classList.remove('d-none');
         } else {
-          reviewInputs.classList.add('d-none');
+            reviewInputs.classList.add('d-none');
         }
-      });
     });
-  });
-
 
   //--- 志願卡片新增刪除移動 --- 
 
-  const container = document.getElementById("cardContainer");
-  // 重新編號
-  function renumberCards() {
-    container.querySelectorAll(".card-white").forEach((card, i) => {
-      const h3 = card.querySelector("h3");
-      // 清空標題內容
-      h3.innerHTML = `志願${i+1}`;
-      // 如果是第一個，補上必填標籤
-      if (i === 0) {
-        h3.innerHTML += ' <span class="badge bg-special-100">必填</span>';
-      }
-    });
-  }
+    //const container = document.getElementById("cardContainer");
+    ////const container = document.getElementById("cardContainer");
 
-  // 新增卡片
-  function addCard(afterCard) {
-    const newCard = afterCard.cloneNode(true);
-    // 清空表單內容
-    newCard.querySelectorAll("select").forEach(sel => sel.value = "");
-    newCard.querySelector("input[type='text']").value = "";
-    container.insertBefore(newCard, afterCard.nextSibling);
-    bindEvents(newCard);
-    renumberCards();
-  }
+    //if (container) {
 
-  // 刪除卡片
-  function deleteCard(card) {
-    if (container.querySelectorAll(".card-white").length > 1) {
-      card.remove();
-      renumberCards();
-    } else {
-      alert("至少要填寫一個志願");
-    }
-  }
+    //    // 重新編號
+    //    function renumberCards() {
+    //        container.querySelectorAll(".card-white").forEach((card, i) => {
+    //            const h3 = card.querySelector("h3");
+    //            // 清空標題內容
+    //            h3.innerHTML = `志願${i + 1}`;
+    //            // 如果是第一個，補上必填標籤
+    //            if (i === 0) {
+    //                h3.innerHTML += ' <span class="badge bg-special-100">必填</span>';
+    //            }
+    //        });
+    //    }
 
-  // 綁定事件
-  function bindEvents(card) {
-    card.querySelector(".btn-add").addEventListener("click", () => addCard(card));
-    card.querySelector(".btn-delete").addEventListener("click", () => deleteCard(card));
-  }
+    //    // 新增卡片
+    //    function addCard(afterCard) {
+    //        const newCard = afterCard.cloneNode(true);
+    //        // 清空表單內容
+    //        newCard.querySelectorAll("select").forEach(sel => sel.value = "");
+    //        newCard.querySelector("input[type='text']").value = "";
+    //        container.insertBefore(newCard, afterCard.nextSibling);
+    //        bindEvents(newCard);
+    //        renumberCards();
+    //    }
 
-  // 初始化
-  container.querySelectorAll(".card-white").forEach(bindEvents);
-  renumberCards();
+    //    // 刪除卡片
+    //    function deleteCard(card) {
+    //        if (container.querySelectorAll(".card-white").length > 1) {
+    //            card.remove();
+    //            renumberCards();
+    //        } else {
+    //            alert("至少要填寫一個志願");
+    //        }
+    //    }
 
-  // 啟用 SortableJS
-  Sortable.create(container, {
-    animation: 150,
-    handle: ".handle",
-    ghostClass: 'dragging',
-    onEnd: () => renumberCards()
-  });
+    //    // 綁定事件
+    //    function bindEvents(card) {
+    //        card.querySelector(".btn-add").addEventListener("click", () => addCard(card));
+    //        card.querySelector(".btn-delete").addEventListener("click", () => deleteCard(card));
+    //    }
 
+    //    // 初始化
+    //    container.querySelectorAll(".card-white").forEach(bindEvents);
+    //    renumberCards();
 
+    //    // 啟用 SortableJS
+    //    Sortable.create(container, {
+    //        animation: 150,
+    //        handle: ".handle",
+    //        ghostClass: 'dragging',
+    //        onEnd: () => renumberCards()
+    //    });
+    //}
 
+  
 
  
 
@@ -395,3 +430,258 @@ document.addEventListener("scroll", function () {
     header.classList.remove("color");
   }
 });
+
+
+// 設定 jQuery UI Datepicker 為繁體中文
+$.datepicker.setDefaults($.datepicker.regional["zh-TW"]);
+// 設定 jQuery UI Timepicker 為繁體中文
+$.timepicker.setDefaults($.timepicker.regional["zh-TW"]);
+// 共用日期欄位初始化
+function initTWDatepicker(selector, withTime) {
+    appendTarget = /*appendTarget || */'body';
+    if (withTime) {
+        $(selector).datetimepicker({
+            changeYear: true,
+            changeMonth: true,
+            dateFormat: 'yy/mm/dd',
+            timeFormat: 'HH:mm',
+            controlType: 'select',
+            stepMinute: 5,
+            appendTo: appendTarget, // ★★★ 這行是關鍵
+            timepickerPosition: 'right',
+            //position: { my: "left top", at: "right top" }, 
+            beforeShow: function (input) {
+                // 只設定 datepicker 的預設值，不要動 input
+                var val = $(input).val();
+                if (val) {
+                    var datePart = val.split(' ')[0];
+                    var timePart = val.split(' ')[1] || '00:00';
+                    var parts = datePart.split('/');
+                    var timeParts = timePart.split(':');
+                    if (parts.length === 3) {
+                        var year = parseInt(parts[0], 10) + 1911;
+                        var month = parseInt(parts[1], 10) - 1;
+                        var day = parseInt(parts[2], 10);
+                        var hour = timeParts[0] ? parseInt(timeParts[0], 10) : 0;
+                        var minute = timeParts[1] ? parseInt(timeParts[1], 10) : 0;
+                        $(this).datetimepicker('setDate', new Date(year, month, day, hour, minute));
+                    }
+                }
+                setTimeout(replaceYearText, 0);
+                // 修正：強制還原民國年格式
+                setTimeout(function () {
+                    var d = $(input).datetimepicker('getDate');
+                    if (d) {
+                        var yearTW = d.getFullYear() - 1911;
+                        var month = leftPad(d.getMonth() + 1, 2);
+                        var day = leftPad(d.getDate(), 2);
+                        var hour = leftPad(d.getHours(), 2);
+                        var minute = leftPad(d.getMinutes(), 2);
+                        $(input).val(`${yearTW}/${month}/${day} ${hour}:${minute}`);
+                    }
+                }, 10);
+                setTimeout(function () {
+                    // 置中 datetimepicker 視窗
+                    var $dp = $('#ui-datepicker-div');
+                    var win = $(window);
+                    var left = (win.width() - $dp.outerWidth()) / 2 + win.scrollLeft();
+                    var top = (win.height() - $dp.outerHeight()) / 2 + win.scrollTop();
+                    $dp.css({ position: 'absolute', left: left + 'px', top: top + 'px', zIndex: 9999 });
+                }, 0);
+                // ★★★ 這裡加 position 設定
+                //return {
+                //    my: "left top",
+                //    at: "right top",
+                //    of: input,
+                //    collision: "flip"
+                //};
+            },
+            onChangeMonthYear: function () { setTimeout(replaceYearText, 0); },
+            onSelect: function (dateText, inst) {
+                setTimeout(() => {
+                    let d = $(this).datetimepicker('getDate');
+                    if (d) {
+                        let yearTW = d.getFullYear() - 1911;
+                        let month = leftPad(d.getMonth() + 1, 2);
+                        let day = leftPad(d.getDate(), 2);
+                        let hour = leftPad(d.getHours(), 2);
+                        let minute = leftPad(d.getMinutes(), 2);
+                        $(this).val(`${yearTW}/${month}/${day} ${hour}:${minute}`);
+                    }
+                }, 0);
+            },
+            onClose: function (dateText, inst) {
+                setTimeout(() => {
+                    let d = $(this).datetimepicker('getDate');
+                    if (d) {
+                        let yearTW = d.getFullYear() - 1911;
+                        let month = leftPad(d.getMonth() + 1, 2);
+                        let day = leftPad(d.getDate(), 2);
+                        let hour = leftPad(d.getHours(), 2);
+                        let minute = leftPad(d.getMinutes(), 2);
+                        $(this).val(`${yearTW}/${month}/${day} ${hour}:${minute}`);
+                    }
+                }, 0);
+            }
+        });
+    } else {
+        $(selector).datepicker({
+            changeYear: true,
+            changeMonth: true,
+            dateFormat: 'yy/mm/dd',
+            defaultDate: null, // 不預設今天
+            appendTo: appendTarget, // ★★★ 這行是關鍵
+            beforeShow: function (input) {
+                var val = $(input).val();
+                // 只有有值時才 setDate，否則不設定
+                if (val) {
+                    var parts = val.split('/');
+                    if (parts.length === 3) {
+                        var year = parseInt(parts[0], 10) + 1911;
+                        var month = parseInt(parts[1], 10) - 1;
+                        var day = parseInt(parts[2], 10);
+                        $(this).datepicker('setDate', new Date(year, month, day));
+                    }
+                }
+                setTimeout(replaceYearText, 0);
+                // 修正：強制還原民國年格式
+                setTimeout(function () {
+                    if (val) {
+                        var inst = $.datepicker._getInst(input);
+                        if (inst && inst.selectedYear && inst.selectedMonth != null && inst.selectedDay) {
+                            var yearTW = inst.selectedYear - 1911;
+                            var month = leftPad(inst.selectedMonth + 1, 2);
+                            var day = leftPad(inst.selectedDay, 2);
+                            $(input).val(`${yearTW}/${month}/${day}`);
+                        }
+                    }
+                   
+                }, 10);
+                setTimeout(function () {
+                    // 置中 datepicker 視窗
+                    var $dp = $('#ui-datepicker-div');
+                    var win = $(window);
+                    var left = (win.width() - $dp.outerWidth()) / 2 + win.scrollLeft();
+                    var top = (win.height() - $dp.outerHeight()) / 2 + win.scrollTop();
+                    $dp.css({ position: 'absolute', left: left + 'px', top: top + 'px', zIndex: 9999 });
+                }, 0);
+                //// ★★★ 這裡加 position 設定
+                //return {
+                //    my: "left bottom",
+                //    at: "left top",
+                //    collision: "flip"
+                //};
+            },
+            onChangeMonthYear: function () { setTimeout(replaceYearText, 0); },
+            onSelect: function (dateText, inst) {
+                var yearAD = inst.selectedYear;
+                var yearTW = yearAD - 1911;
+                var month = leftPad(inst.selectedMonth + 1, 2);
+                var day = leftPad(inst.selectedDay, 2);
+                $(this).val(`${yearTW}/${month}/${day}`);
+            },
+            onClose: function (dateText, inst) {
+                if (!dateText) {
+                    $(this).val('');
+                    return;
+                }
+                if (inst.selectedYear && inst.selectedMonth != null && inst.selectedDay) {
+                    var yearTW = inst.selectedYear - 1911;
+                    var month = leftPad(inst.selectedMonth + 1, 2);
+                    var day = leftPad(inst.selectedDay, 2);
+                    $(this).val(`${yearTW}/${month}/${day}`);
+                }
+            }
+        });
+    }
+   
+    setTimeout(replaceYearText, 0);
+
+}
+
+
+
+// 日曆 icon 點擊觸發
+$(document).on('click', '.calendar-trigger', function () {
+    var target = $(this).data('target');
+    $(target).datepicker('show');
+});
+
+// 左側補零
+//function leftPad(num, len) {
+//    return num.toString().padStart(len, '0');
+//}
+function leftPad(num, len) {
+    if (num === undefined || num === null || isNaN(num)) return ''.padStart(len, '0');
+    return num.toString().padStart(len, '0');
+}
+
+// 民國年顯示
+function replaceYearText() {
+    $('.ui-datepicker-year option').each(function () {
+        var adYear = parseInt($(this).val(), 10);
+        if (!isNaN(adYear)) {
+            $(this).text((adYear - 1911));
+        }
+    });
+}
+
+// 民國年轉西元年
+function twToAd(dateStr) {
+    // 支援格式：113/06/01 或 113-06-01
+    if (!dateStr) return "";
+    var parts = dateStr.split(/[\/\-]/);
+    if (parts.length !== 3) return dateStr;
+    var year = parseInt(parts[0], 10) + 1911;
+    return year + "/" + parts[1] + "/" + parts[2];
+}
+
+//檢查市話 正確：true
+function CheckTel(v) {
+    var reg = /^[0-9]{8}$/;
+    if (!reg.test(v)) {
+        return false;
+    } else {
+        return true;
+    }
+}
+
+//檢查手機 正確：true
+function ValidateMobileNumber(number) {
+    var regex = /^09\d{8}$/;
+    return regex.test(number);
+}
+
+//檢查Email 正確：true
+function CkEmail(email) {
+    var regex = /^[A-Za-z0-9]+([._\-\+]*[A-Za-z0-9]+)*@([A-Za-z0-9\-]+\.)+[A-Za-z]{2,}$/;
+    return regex.test(email);
+}
+
+//檢查輸入時間
+function CheckTime(e, value, Type) {
+    //Type=>1：(小時) 2：(分鐘)
+    value = (parseInt(value = value.replace(/\D/g, ''), 10))
+    if (Type === 1 && (value > 23 || value < 0)) {
+        value = 0;
+    } else if (Type === 2 && (value > 59 || value < 0)) {
+        value = 0;
+    }
+    $(e).val(value);
+    return false;
+}
+
+//只能輸入數字
+//function ValidateNumber(e, pnumber) {
+//    if (!/^\d+$/.test(pnumber)) {
+//        $(e).val(/^\d+/.exec($(e).val()));
+//    }
+//    return false;
+//}
+function ValidateNumber(input) {
+    // input 是原生 DOM 元素
+    var value = input.value;
+    // 只允許數字
+    input.value = value.replace(/[^0-9]/g, '');
+    return true;
+}
