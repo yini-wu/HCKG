@@ -1,5 +1,5 @@
 @charset "UTF-8";
-@import "vendor/bootstrap-icons/bootstrap-icons.css";
+@import url("vendor/bootstrap-icons/bootstrap-icons.css");
 :root,
 [data-bs-theme=light] {
   --bs-blue: #ABF0FF;
@@ -655,7 +655,7 @@ progress {
   color: #333333;
 }
 .blockquote-footer::before {
-  content: "??;
+  content: "— ";
 }
 
 .img-fluid {
@@ -21305,7 +21305,7 @@ ol, ul {
 }
 
 a {
-  /* text-decoration: none; //?湔霈link-decoration */
+  /* text-decoration: none; //更改變數link-decoration */
   color: inherit;
   display: inline-block;
 }
@@ -21313,12 +21313,12 @@ a {
 h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
   letter-spacing: 0.1em;
   line-height: 1.5;
-  /* ?湔霈margin bottom ??銝??eadings??*/
+  /* 更改變數margin bottom 和下一個頭有headings的 */
 }
 
 p {
   letter-spacing: 0.1em;
-  /*銵函內摮????臬?擃之撠? 10%??/
+  /*表示字母間距是字體大小的 10%。*/
 }
 
 .text-left {
@@ -21566,7 +21566,7 @@ p {
   display: block;
 }
 
-/* 獢? logo ? banner 銝?*/
+/* 桌機 logo 疊在 banner 上 */
 .header-pagelogo {
   position: absolute;
   top: 15px;
@@ -21575,7 +21575,7 @@ p {
   z-index: 2;
 }
 
-/* ??餈???*/
+/* 手機返回鍵 */
 .btn-back {
   position: absolute;
   top: 50%;
@@ -21691,7 +21691,7 @@ p {
 }
 
 .chatbot-box:hover .chatbot-title::before {
-  content: "擐砌?????;
+  content: "馬上服務您";
   position: absolute;
   top: 0;
   left: 0;
@@ -21704,7 +21704,7 @@ p {
   border-radius: 10px 0 10px 10px;
 }
 
-/* ?予閬? */
+/* 聊天視窗 */
 .chatbot-container {
   position: fixed;
   bottom: 35px;
@@ -21733,7 +21733,7 @@ p {
   pointer-events: none;
 }
 
-/* ??collapse 撅??＊蝷?*/
+/* 當 collapse 展開時顯示 */
 .chatbot-container.show {
   opacity: 1;
   visibility: visible;
@@ -23348,7 +23348,7 @@ a.news-item:hover svg {
   pointer-events: none;
 }
 
-/* ?嚗isabled ???嚗???暺?*/
+/* 關鍵：disabled 狀態下，只有按鈕能點 */
 .is-disabled .btnOutlineRounded-small {
   pointer-events: auto;
 }
@@ -24088,7 +24088,7 @@ thead tr th {
   font-weight: bold;
 }
 
-/* RWD ??憛見撘?*/
+/* RWD 垂直區塊樣式 */
 @media (max-width: 768px) {
   .table,
   .table thead,
@@ -24114,13 +24114,13 @@ thead tr th {
     padding: 0px;
   }
   .table tbody tr th::before, .table tbody tr td::before {
-    content: attr(data-label); /* 雿輻 data-label 憿舐內撠?銵券?批捆 */
+    content: attr(data-label); /* 使用 data-label 顯示對應表頭內容 */
     color: #333333;
     padding: 8px;
     min-width: 40%;
     display: inline-block;
-    white-space: pre-wrap; /* 靽?蝛箇銝西??銵?*/
-    word-break: break-word; /* ??瑕???銵?*/
+    white-space: pre-wrap; /* 保留空白並自動換行 */
+    word-break: break-word; /* 遇到長字時換行 */
   }
   .table tbody tr td span.content,
   .table tbody tr th span.content {
