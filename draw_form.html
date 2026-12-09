@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./img/logo/HC_logo.png" type="image/png">
+    <title>填寫綁籤資料 | 新竹市公共化幼兒園招生資訊網</title>
+    <meta name="keywords" content="新竹市, 公共化幼兒園, 幼兒園招生, 線上登記報名, 抽籤結果查詢, 報到回覆, 缺額查詢, 學前教育">
+    <meta name="description" content="新竹市公共化幼兒園招生資訊網，提供幼兒園招生線上登記報名與查詢、抽籤結果公告、報到回覆功能，並即時揭示新竹市各行政區登記人數及缺額情形，協助家長快速掌握招生資訊。">
+    
+    <meta property="og:title" content="新竹市公共化幼兒園招生資訊網｜線上登記、抽籤結果與缺額查詢">
+    <meta property="og:description" content="提供新竹市公共化幼兒園招生線上登記報名、抽籤結果查詢、報到回覆及各區即時缺額揭示，讓家長一次掌握完整招生資訊。">
+    <meta property="og:url" content="#">
+    <meta property="og:type" content="website">
+
+    <!-- <meta property="og:image" content="#"> -->
+
+    <link rel="stylesheet" href="css/all.css">
+
+  
+</head>
+<body class="bg-primary-200">
+    <header id="header" class="header"></header>
+     <section class="container d-none d-lg-block mt-10">
+        <div class="flex-row-center text-left gap-10">
+            <a href="#C" accesskey="C" tabindex="0" title="中央內容區 Alt + C">: : :</a>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item text-success-100 fw-medium">
+                        <a href="/index.html" class=" flex-row-center gap-3 "><i class="bi bi-house-door"></i>返回首頁</a>
+                    </li>
+                    <li class="breadcrumb-item text-success-100 fw-medium">
+                        <a href="server.html">登記查詢選擇</a>
+                    </li>
+                    
+                    <li class="breadcrumb-item active" aria-current="page">填寫綁籤資料</li>
+                </ol>
+            </nav>
+        </div>
+        
+     </section>
+    <main>
+        <section class="container mt-10">
+             <div class="row flex-center-center">
+                <div class="col-12 col-lg-10">
+                    <form class="mt-lg-12 mt-5" action="" method="POST">
+                        <div class="cardOutline-notion card-success-600">
+                            <i class="bi bi-exclamation-circle fs-4 text-success-600"></i>
+                            <p>請注意：綁籤幼兒必須已完成個別登記。此頁面僅提供設定「綁籤」關係，確認以「一籤」方式抽出。</p>
+                        </div>
+                        <div class="cardRoundedLg card-white mt-5 mt-lg-10">
+                                <div class="card-top">
+                                    <img src="img/icon/填寫報名資料/申請人.svg" alt="">
+                                    <p class="fs-5 fs-lg-4 fw-bold text-gray-600">綁籤幼兒1 - 主綁定</p>
+                                </div>
+                                <div class="row gy-5 text-left">
+                                    <div class="col-12 col-lg-6">
+                                        <p>姓名：<span class="fw-bold fs-5">邱家家</span></p>
+                                    </div>
+                                    <div class="col-12 col-lg-6">
+                                        <p>登記階段：<span class="fw-bold fs-5">招生辦理階段</span></p>
+                                    </div>
+                                    <div class="col-12 col-lg-6">
+                                        <p>年齡：<span class="fw-bold fs-5">5歲</span></p>
+                                    </div>
+                                    <div class="col-12 col-lg-6">
+                                        <p>班級：<span class="fw-bold fs-5">3-5歲班</span></p>
+                                    </div>
+                                    <div class="col-12 col-lg-6">
+                                        <p>身分別：<span class="fw-bold fs-5">5歲一般幼兒</span></p>
+                                    </div>
+                                    <div class="col-12 col-lg-6">
+                                        <p>登記幼兒園：<span class="fw-bold fs-5">新竹市北區艾丁堡國際幼兒園</span></p>
+                                    </div>
+                                     <div class="col-12 col-lg-6">
+                                        <div class="card-label">
+                                            <label for="kid_tel"><span class="text-danger">*</span>電話/手機</label>
+                                            <input type="text" id="kid_tel" name="kid_tel" required  class="form-control" placeholder="請輸入電話/手機"  aria-label="請輸入電話/手機"/>
+                                        </div>
+                                    </div>
+                                </div>
+                        </div>
+                        <img src="img/icon/綁籤幼兒圓紫.svg" class="mt-5 mt-lg-10" alt="">
+                        <div class="cardRoundedLg card-success-600 mt-5 mt-lg-10">
+                                <div class="card-top">
+                                    <img src="img/icon/綁籤幼兒橘.svg" alt="">
+                                    <div>
+                                        <p class="fs-5 fs-lg-4 fw-bold text-gray-600">綁籤幼兒 - 新增綁定對象</p>
+                                        <p class="text-gray-500">請輸入其他欲綁定之兄弟姊妹資料</p>
+                                    </div>
+                                </div>
+                                <div id="bindKidsContainer" class="flex-column d-flex gap-5">
+                                    <div class="cardRounded card-success-600 bind-kid-card">
+                                        <div class="flex-row-between">
+                                            <div class="flex-row-center gap-5">
+                                                <div class="btnPill-small btn-success-600 bind-kid-number">2</div>
+                                                <p>綁籤幼兒 (<span class="bind-kid-text">2</span>)</p>
+                                            </div>
+                                            <button type="button" class="trash-icon"><i class="bi bi-trash"></i></button>
+                                        </div>
+                                        <div class="row gy-5">
+                                        <div class="col-12 col-lg-6">
+                                            <div class="card-label">
+                                                <label for="kid_idno"><span class="text-danger">*</span>身分證字號(或居留證號)</label>
+                                                <input type="text" id="kid_idno" name="kid_idno" required  class="form-control" placeholder="請輸入身分證字號"  aria-label="請輸入身分證字號"/>
+                                                
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" name="kid_resident" id="kid_resident" value="居留證10碼">
+                                                    <label class="form-check-label" for="kid_resident">居留證10碼</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-lg-6">
+                                            <div class="card-label">
+                                                <label for="kid_by"><span class="text-danger">*</span>幼兒生日</label>
+                                                <div class="flex-row-center flex-wrap gap-3">
+                                                    <span>民國</span>
+                                                    <select id="kid_by" name="kid_by" class="form-select outline-form" required>
+                                                        <option value="">請選擇</option>
+                                                        <option value="112year">112</option>
+                                                        <option value="113year">113</option>
+                                                        <option value="114year">114</option>
+                                                    </select>
+                                                    <span>年</span>
+                                                    <select id="kid_bm" name="kid_bm" class="form-select outline-form">
+                                                        <option value="">請選擇</option>
+                                                        <option value="1month">1</option>
+                                                        <option value="2month">2</option>
+                                                        <option value="3month">3</option>
+                                                        <option value="4month">4</option>
+                                                        <option value="5month">5</option>
+                                                        <option value="6month">6</option>
+                                                        <option value="7month">7</option>
+                                                        <option value="8month">8</option>
+                                                        <option value="9month">9</option>
+                                                        <option value="10month">10</option>
+                                                        <option value="11month">11</option>
+                                                        <option value="12month">12</option>
+                                                    </select>
+                                                    <span>月</span>
+                                                    <select id="kid_bd" name="kid_bd" class="form-select outline-form">
+                                                        <option value="">請選擇</option>
+                                                        <option value="1">1</option>
+                                                        <option value="2">2</option>
+                                                        <option value="3">3</option>
+                                                        <option value="4">4</option>
+                                                        <option value="5">5</option>
+                                                        <option value="6">6</option>
+                                                        <option value="7">7</option>
+                                                        <option value="8">8</option>
+                                                        <option value="9">9</option>
+                                                        <option value="10">10</option>
+                                                        <option value="11">11</option>
+                                                        <option value="12">12</option>
+                                                        <option value="13">13</option>
+                                                        <option value="14">14</option>
+                                                        <option value="15">15</option>
+                                                        <option value="16">16</option>
+                                                        <option value="17">17</option>
+                                                        <option value="18">18</option>
+                                                        <option value="19">19</option>
+                                                        <option value="20">20</option>
+                                                        <option value="21">21</option>
+                                                        <option value="22">22</option>
+                                                        <option value="23">23</option>
+                                                        <option value="24">24</option>
+                                                        <option value="25">25</option>
+                                                        <option value="26">26</option>
+                                                        <option value="27">27</option>
+                                                        <option value="28">28</option>
+                                                        <option value="29">29</option>
+                                                        <option value="30">30</option>
+                                                        <option value="31">31</option>
+                                                    </select>
+                                                    <span>日</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <button type="button" class="btnDashRounded btn-success-600">
+                                    <img src="img/icon/新增綁籤紫.svg" alt="">
+                                    新增一位綁籤幼兒</button>
+                                
+                        </div>
+                        <div class="cardRoundedLg card-white mt-5 mt-lg-10">
+                                <div class="card-top">
+                                    <img src="img/icon/再次確認.svg" alt="">
+                                    <p class="fs-5 fs-lg-4 fw-bold text-gray-600">再次確認</p>
+                                </div>
+                                <div class="flex-column-center gap-15">
+                                    <div class="form-check agreeCheck-custom">
+                                        <input class="form-check-input m-0" type="checkbox" name="agreeCheck" id="agreeCheck" value="我已詳細閱讀並同意上述內容">
+                                        <label class="form-check-label" for="agreeCheck">
+                                            綁籤幼兒為雙(多)胞胎幼兒(或同學玲兄弟姊妹)，確認以「一籤」方式抽出。
+                                            <p class="text-left fw-normal">已確認上述說明，並經幼兒法定代理人同意。</p>
+                                        </label>
+                                    </div>
+                                    <button type="submit" class="btnRounded btn-gray-400" data-bs-toggle="modal" data-bs-target="#successLinkModal">
+                                        <i class="bi bi-link-45deg fs-4"></i>
+                                        確認綁籤
+                                    </button>
+                                </div>
+                        </div>
+                        
+                    </form>
+                </div>
+             </div>
+            
+           
+        </section>
+       
+    </main>
+
+       <aside id="fixed"></aside>
+    <footer id="footer"></footer>
+
+     <!-- 綁籤成功 Modal -->
+    <div class="modal fade" id="successLinkModal" tabindex="-1" aria-labelledby="successLinkModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+            <div class="modal-header">
+                <p></p>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+            <p class="fw-bold fs-lg-3 fs-5">綁籤成功<br>可至【綁籤幼兒申請/查詢】</p>
+            <img src="img/icon/綁籤成功.svg" class=" mx-auto" alt="">
+            </div>
+            <div class="modal-footer">
+                <a href="/server.html" role="button" class="btnRounded btn-success-600">
+                    <p>確定</p>
+                </a>
+            </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- jQuery 3.6.4 -->
+     <script src="node_modules/jquery/dist/jquery.min.js"></script>
+    <!-- Bootstrap 5 -->
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+    <!-- 載入表頭表尾 -->
+    <script>
+        $(function(){
+            $("#header").load("./layout/header.html");
+            $("#footer").load("./layout/footer.html");
+            $("#fixed").load("./layout/fixed.html");
+        });
+    </script>
+
+    <script type="module" src="js/main.js"></script>
+    
+</body>
+</html>

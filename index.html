@@ -3,263 +3,537 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="./img/logo/edu_logo.png" type="image/png">
-    <title>新北市學前特殊教育需求暨幼兒優先入園</title>
-    <meta name="keywords" content="新北市, 學前特殊教育, 幼兒優先入園, 線上報名, 特教資格, 入園流程">
-    <meta name="keywords" content="新北市幼兒入園, 學前特殊教育需求, 幼兒優先入園報名, 線上報名系統, 報名資格, 分發結果">
-    <meta name="keywords" content="新北市, 學前特教, 幼兒優先入園, 報名日期, 資格審查, 線上作業流程">
-    <meta name="description" content="提供新北市學前特殊教育需求暨幼兒優先入園完整資訊，從紙本作業全面改為線上報名，內容涵蓋報名時間、資格審查、分發與結果公告，方便家長輕鬆完成入園流程。">
+    <link rel="icon" href="./img/logo/HC_logo.png" type="image/png">
+    <title>新竹市公共化幼兒園招生資訊網</title>
+    <meta name="keywords" content="新竹市, 公共化幼兒園, 幼兒園招生, 線上登記報名, 抽籤結果查詢, 報到回覆, 缺額查詢, 學前教育">
+    <meta name="description" content="新竹市公共化幼兒園招生資訊網，提供幼兒園招生線上登記報名與查詢、抽籤結果公告、報到回覆功能，並即時揭示新竹市各行政區登記人數及缺額情形，協助家長快速掌握招生資訊。">
     
-    <meta property="og:title" content="新北市學前特殊教育需求暨幼兒優先入園｜線上報名與鑑定審查流程">
-    <meta property="og:description" content="掌握新北市學前特殊教育需求暨幼兒優先入園資訊，由紙本改為線上報名，包含資格審查、分發結果與重要日期，讓家長輕鬆完成入園手續。">
+    <meta property="og:title" content="新竹市公共化幼兒園招生資訊網｜線上登記、抽籤結果與缺額查詢">
+    <meta property="og:description" content="提供新竹市公共化幼兒園招生線上登記報名、抽籤結果查詢、報到回覆及各區即時缺額揭示，讓家長一次掌握完整招生資訊。">
     <meta property="og:url" content="#">
     <meta property="og:type" content="website">
+
     <!-- <meta property="og:image" content="#"> -->
 
     <link rel="stylesheet" href="css/all.css">
 
   
 </head>
-<body class="bg-special-110">
-    <header id="header" class="header"></header>
-    <main class="c-main-visual">
-        <section class="container">
-            <div class="row align-items-center flex-wrap-reverse">
-                <div class="col-lg-6 col-12 flex-column-center gap-10 py-10 py-lg-22">
-                    <h2 class="text-success-100 fw-bold">協助 <span class="shortFont-custom" data-stroke="家長">家長</span></h2>
-                    <div class="row">
-                        <!-- Step 1 -->
-                        <div class="col-6 col-lg-3 flex-column-center">
-                            <div class="progress-container" data-progress="0.25">
-                                <svg class="progress-circle" viewBox="0 0 140 140">
-                                <circle class="progress-bg" cx="70" cy="70" r="60"></circle>
-                                <circle class="progress-bar" cx="70" cy="70" r="60"></circle>
-                                </svg>
-                                <p class="text-success-100 stepTitle">線上申請</p>
-                            </div>
-                            <p class="text-success-100">step.<span class="fs-6">1</span></p>
-                        </div>
-                        <!-- Step 2 -->
-                         <div class="col-6 col-lg-3 flex-column-center">
-                            <div class="progress-container" data-progress="0.5">
-                                <svg class="progress-circle" viewBox="0 0 140 140">
-                                <circle class="progress-bg" cx="70" cy="70" r="60"></circle>
-                                <circle class="progress-bar" cx="70" cy="70" r="60"></circle>
-                                </svg>
-                                <p class="text-success-100 stepTitle">審查結果</p>
-                            </div>
-                            <p class="text-success-100">step.<span class="fs-6">2</span></p>
-                         </div>
-                        <!-- Step 3 -->
-                         <div class="col-6 col-lg-3 flex-column-center">
-                            <div class="progress-container" data-progress="0.75">
-                                <svg class="progress-circle" viewBox="0 0 140 140">
-                                <circle class="progress-bg" cx="70" cy="70" r="60"></circle>
-                                <circle class="progress-bar" cx="70" cy="70" r="60"></circle>
-                                </svg>
-                                <p class="text-success-100 stepTitle">志願分發</p>
-                            </div>
-                            <p class="text-success-100">step.<span class="fs-6">3</span></p>
-                         </div>
-                        <!-- Step 4 -->
-                         <div class="col-6 col-lg-3 flex-column-center">
-                            <div class="progress-container" data-progress="1">
-                                <svg class="progress-circle" viewBox="0 0 140 140">
-                                <circle class="progress-bg" cx="70" cy="70" r="60"></circle>
-                                <circle class="progress-bar" cx="70" cy="70" r="60"></circle>
-                                </svg>
-                                <p class="text-success-100 stepTitle">線上報到</p>
-                            </div>
-                            <p class="text-success-100">step.<span class="fs-6">4</span></p>
-                         </div>
-                        
-                    </div>
-                    <p class="text-success-100">一起完成 <span class="fs-4 fw-bold">幼兒特殊教育入園</span> 申請與鑑定流程</p>
-                    <div class="flex-center-center gap-5 gap-lg-12 flex-wrap w-100">
-                        <a class="btnPill btn-primary-100 col-10 col-lg-4" href="/login.html"><i class="bi bi-person me-5"></i>登入</a>
-                        <a class="btnPill btn-success-200 col-10 col-lg-4" href="/register.html"></i>註冊</a>
-                    </div>
-                    
-                </div>
-                <div class="col-lg-6 col-12 pt-10 pt-lg-0">
-                    <img src="/img/dec/main-visual_images.png" class="dec-situation" alt="審查情境">
-                </div>
+<body>
+    <header>
+        <section class="positon-relative">
+            <div class="container">
+                <img src="/img/logo/新竹市政府教育處logo.svg" alt="新竹市政府教育處" class="header-logo position-absolute">
+                <img src="/img/hero/過馬路.png" alt="" class="header-birds d-none d-md-block">
             </div>
-            <div class="row">
-                <div class="col-12 col-lg-3">
-                    <h2 class="line-title">公告查詢</h2>
-                    <div class="cardRounded card-white">
-                        <div class="card-label col-12 col-lg-6 w-100 ">
-                            <label for="publishDate">發布日期</label>
-                            <div class="flex-center-center flex-wrap">
-                                <input type="date" id="publishStart" name="publishDate" class="form-control outline-form" aria-label="選擇發布起始日期">
-                                <p>~</p>
-                                <input type="date" id="publishEnd" name="publishDate" class="form-control outline-form" aria-label="選擇發布結束日期">
-                            </div>
-                            
-                        </div>
-                        <div class="card-label col-12 ">
-                            <label for="keyword">關鍵字</label>
-                            <input type="text" id="keyword" name="keyword" class="form-control" placeholder="請輸入關鍵字"  aria-label="請輸入關鍵字"/>
-                        </div>
-                        <button type="submit" class="btnOutlineRounded btn-primary-100">查詢<i class="bi bi-arrow-right-short"></i></button>
+            <h1>
+                <picture>
+                    <source media="(min-width: 768px)" srcset="/img/hero/首頁banner-lg.jpg" alt="新竹市公共化幼兒園招生資訊網">
+                    <img src="/img/hero/首頁banner-sm.jpg" style="width: 100%;" alt="新竹市公共化幼兒園招生資訊網">
+                </picture>
+            </h1>
+        </section>
+         
+    </header>
+    <section class="container d-none d-lg-block mt-lg-23">
+        <div class="flex-row-between">
+            <a href="#C" accesskey="C" tabindex="0" title="中央內容區 Alt + C">: : :</a>
+            <a href="site_guide.html" role="button" class="sitemap-button">網站導覽</a>
+        </div>
+    </section>
+    <main class="container flex-column-start my-10 gap-lg-19 gap-10">
+        <section class="grid grid-lg-57" id="Register">
+            <div>
+                 <div class="cardRounded card-yellow flex-row-md-start flex-column gap-md-12 gap-5">
+                    <div class="flex-row-center gap-5">
+                         <img src="/img/icon/網路線上登記.jpg" alt="">
+                         <h2 class="d-md-none">網路線上登記</h2>
                     </div>
-                </div>
-                <div class="col-12 col-lg-9">
-                    <div class="flex-row-between underLine-primary-100 mb-9">
-                        <h2 class="line-title border-0 m-0 p-0">最新消息</h2>
-                        <a href="/news.html" role="button" class="flex-center-end">顯示更多
-                            <i class="bi bi-arrow-right-short btnPill btn-primary-100 ms-5 px-8"></i>
+                    <div class="card-right">
+                        <h2 class="d-none d-md-block">網路線上登記</h2>
+                        <div class="flex-row-center gap-5">
+                            <i class="bi bi-check-circle text-primary-100"></i>
+                            <p class="text-gray-500">符合資格者可直接線上完成報名</p>
+                        </div>
+                        <div>
+                            <div class="cardOutline-time">
+                                <div class="badge-time">第一階段</div>
+                                <p>114/3/08(六) 10:00<br><span>至 3/14(五) 23:59 止</span></p>
+                            </div>
+                            <div class="cardOutline-time">
+                                <div class="badge-time">第二階段</div>
+                                <p>114/3/16(日) 10:00<br><span>至 3/21(五) 23:59 止</span></p>
+                            </div>
+                        </div>
+                        <div class="card-bottom">
+                            <a href="#" target="_blank" role="button" class="btn-download">
+                            下載操作手冊 (PDF，另開新視窗)
+                            </a>
+                            <a href="/server.html" role="button" class="btnRounded btn-success-200">
+                                <p>立即前往登記/查詢</p>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                 </div>
+                 <div class="row g-5 mt-10">
+                    <div class="col-12 col-md-6 col-lg-5">
+                        <a href="#" target="_blank" title="登記報名操作影片(另開新分頁)" class="cardVideo card-success-500">
+                            <i class="bi bi-play-btn"></i>
+                            <p>登記報名操作影片</p>
                         </a>
                     </div>
-                    
-                    <div class="cardRounded card-white">
-                        <ul class="tabNav flex-row-between flex-wrap" data-prefix="indexNews" role="tablist">
-                            <li class="btnSquare btnWhite current " tabindex="0"  aria-selected="true" aria-label="顯示所有消息" role="tab">所有消息</li>
-                            <li class="btnSquare btnWhite " tabindex="-1" aria-selected="false" aria-label="顯示站務公告" role="tab">站務公告</li>
-                            <li class="btnSquare btnWhite " tabindex="-1" aria-selected="false" aria-label="顯示家長公告" role="tab">家長公告</li>
-                            <li class="btnSquare btnWhite " tabindex="-1" aria-selected="false" aria-label="顯示評估人員公告" role="tab">評估人員公告</li>
-                            <li class="btnSquare btnWhite " tabindex="-1" aria-selected="false" aria-label="顯示審議委員公告" role="tab">審議委員公告</li>
-                        </ul>
-                        <div class="tabContent w-100">
-                            <!-- 所有消息 -->
-                            <div class="list current" role="tabpanel">
-                                <ul class="p-0">
-                                    <li><a href="/new-page.html" class="list-item">
-                                        <div class="list-left">
-                                        <time datetime="2025-09-10" class="text-gray-400">2025-09-10</time>
-                                        <div class="btnOutlineRounded btn-badge">重要</div>
-                                        </div>
-                                        <p>【系統維護公告】每日定時18時系統維護，此時段請暫勿登入系統</p>
-                                    </a></li>
-                                    <li><a href="#" class="list-item">
-                                            <div class="list-left">
-                                            <time datetime="2025-02-17" class="text-gray-400">2025-02-17</time>
-                                            <div class="btnOutlineRounded btn-badge">公告</div>
-                                            </div>
-                                            <p> 新北市鑑定系統v3.0正式更名為「新北市身心障礙教育服務作業系統」</p>
-                                        </a></li>
-                                     <li><a href="#" class="list-item">
-                                        <div class="list-left">
-                                        <time datetime="2025-07-10" class="text-gray-400">2025-07-10</time>
-                                        <div class="btnOutlineRounded btn-badge">重要</div>
-                                        </div>
-                                        <p>【系統維護公告】每日定時18時系統維護，此時段請暫勿登入系統</p>
-                                    </a></li>
-                                    <li><a href="#" class="list-item">
-                                            <div class="list-left">
-                                            <time datetime="2025-02-17" class="text-gray-400">2025-02-17</time>
-                                            <div class="btnOutlineRounded btn-badge">公告</div>
-                                            </div>
-                                            <p> 新北市鑑定系統v3.0正式更名為「新北市身心障礙教育服務作業系統」</p>
-                                        </a></li>
-                                    <li><a href="#" class="list-item">
-                                            <div class="list-left">
-                                            <time datetime="2025-02-17" class="text-gray-400">2025-02-17</time>
-                                            <div class="btnOutlineRounded btn-badge">公告</div>
-                                            </div>
-                                            <p> 新北市鑑定系統v3.0正式更名為「新北市身心障礙教育服務作業系統」</p>
-                                        </a></li>
-                                </ul>     
+                    <div class="col-12 col-md-6 col-lg-5">
+                        <a href="#" target="_blank" title="查詢修改操作影片(另開新分頁)"  class="cardVideo card-Green">
+                            <i class="bi bi-play-btn"></i>
+                            <p>查詢修改操作影片</p>
+                        </a>
+                    </div>
+                 </div>
+            </div>
+            <div class="cardRounded card-grayBlue flex-column-start gap-4 gap-lg-10">
+                    <div class="flex-row-between-start w-100">
+                         <div class="flex-row-center gap-4">
+                            <img src="/img/icon/最新消息.jpg" class="border-white-1" alt="">
+                            <div>
+                                <h2>最新消息</h2>
+                                <p class="text-gray-500">即時發布招生相關訊息</p>
                             </div>
-                            <!-- 站務公告 -->
-                            <div class="list" role="tabpanel" hidden>
-                                <ul class="p-0">
-                                    <li><a href="#" class="list-item">
-                                        <div class="list-left">
-                                        <time datetime="2025-09-10" class="text-gray-400">2025-09-10</time>
-                                        <div class="btnOutlineRounded btn-badge">重要</div>
-                                        </div>
-                                        <p>站務公告</p>
-                                    </a></li>
-                                </ul>
-                            </div>
-                            <!-- 家長公告 -->
-                            <div class="list" role="tabpanel" hidden>
-                                <ul class="p-0">
-                                    <li><a href="#" class="list-item">
-                                        <div class="list-left">
-                                        <time datetime="2025-09-10" class="text-gray-400">2025-09-10</time>
-                                        <div class="btnOutlineRounded btn-badge">重要</div>
-                                        </div>
-                                        <p>家長公告</p>
-                                    </a></li>
-                                </ul>
-                            </div>
-                            <!-- 評估人員公告 -->
-                            <div class="list" role="tabpanel" hidden>
-                                <ul class="p-0">
-                                    <li><a href="#" class="list-item">
-                                        <div class="list-left">
-                                        <time datetime="2025-09-10" class="text-gray-400">2025-09-10</time>
-                                        <div class="btnOutlineRounded btn-badge">重要</div>
-                                        </div>
-                                        <p>評估人員公告</p>
-                                    </a></li>
-                                </ul>
-                            </div>
-                            <!-- 審議委員公告 -->
-                            <div class="list" role="tabpanel" hidden>
-                                <ul class="p-0">
-                                    <li><a href="#" class="list-item">
-                                        <div class="list-left">
-                                        <time datetime="2025-09-10" class="text-gray-400">2025-09-10</time>
-                                        <div class="btnOutlineRounded btn-badge">重要</div>
-                                        </div>
-                                        <p>審議委員公告</p>
-                                    </a></li>
-                                </ul>
-                            </div>
-                    
                         </div>
+                        <a href="/news.html" class="flex-row-center gap-6 news-link flex-wrap">
+                            <span class="text-success-400 d-none d-md-block">查看全部</span>
+                            <div class="iconSquare-success-400">
+                                <i class="bi bi-arrow-right"></i>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="news-wrap news-wrap-hero-height">
+                        <ul class="news-content">
+                            <li>
+                                <a href="news_detail.html" class="news-item">
+                                    <div class="flex-column-start">
+                                        <time datetime="2026-03-01" class="text-gray-500">2026-03-01</time>
+                                        <p class="fs-5 text-success-400 fw-bold">115學年度公立幼兒園招生簡章公告</p>
+                                        <p class="text-gray-500 news-item-text">請參閱新竹市115學年度幼兒園招生教育局公告，現場應檢具之證明文件。各園招生名額及詳細資訊請參考簡章內容。</p>
+                                    </div>
+                                    <div class="arrowRight-animate">
+                                        <svg width="16" height="16" fill="currentColor" class="bi bi-chevron-right" viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"></path>
+                                        </svg>
+                                    </div>
+                                    
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="news-item">
+                                    <div class="flex-column-start">
+                                        <time datetime="2026-03-01" class="text-gray-500">2026-03-01</time>
+                                        <p class="fs-5 text-success-400 fw-bold">115學年度公立幼兒園招生簡章公告</p>
+                                        <p class="text-gray-500 news-item-text">請參閱新竹市115學年度幼兒園招生教育局公告，現場應檢具之證明文件。各園招生名額及詳細資訊請參考簡章內容。</p>
+                                    </div>
+                                    <div class="arrowRight-animate">
+                                        <svg width="16" height="16" fill="currentColor" class="bi bi-chevron-right" viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"></path>
+                                        </svg>
+                                    </div>
+                                    
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="news-item">
+                                    <div class="flex-column-start">
+                                        <time datetime="2026-03-01" class="text-gray-500">2026-03-01</time>
+                                        <p class="fs-5 text-success-400 fw-bold">115學年度公立幼兒園招生簡章公告</p>
+                                        <p class="text-gray-500 news-item-text">請參閱新竹市115學年度幼兒園招生教育局公告，現場應檢具之證明文件。各園招生名額及詳細資訊請參考簡章內容。</p>
+                                    </div>
+                                    <div class="arrowRight-animate">
+                                        <svg width="16" height="16" fill="currentColor" class="bi bi-chevron-right" viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"></path>
+                                        </svg>
+                                    </div>
+                                    
+                                </a>
+                            </li>
+                            <!-- 無資料狀態 -->
+                            <li>
+                                <p class="text-center p-10">無資料</p>
+                            </li>
+                        </ul>
+                    </div>
+                   
+                 </div>
+        </section>
+        <section class="row g-12">
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="cardRounded card-white flex-column-center">
+                    <div class="flex-row-center gap-5">
+                         <img src="img/icon/查看各區情形.jpg" alt="">
+                         <h2 class="d-md-none">查看各區情形</h2>
+                    </div>
+                    <div class="card-right">
+                        <h2 class="d-none d-md-block text-center">查看各區情形</h2>
+                        <p class="text-gray-500">即時呈現目前各園登記情形，登記人數包含線上及紙本現場登記。</p>
+                        <div>
+                            <div class="cardOutline-time">
+                                <div class="badge-time">第一階段</div>
+                                <p>114/3/08(六) 09:00<br><span>至3/15(六) 12:00 止</span></p>
+                            </div>
+                            <div class="cardOutline-time">
+                                <div class="badge-time">第二階段</div>
+                                <p>114/3/16(日) 09:00<br><span>至3/22(六) 12:00 止</span></p>
+                            </div>
+                        </div>
+                        <div class="card-bottom">
+                            <a href="/Reveal.html" role="button" class="btnRounded btn-special-200">
+                                <p>查看登記及缺額情形</p>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                 </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="cardRounded card-white flex-column-center" id="Check">
+                    <div class="flex-row-center gap-5">
+                         <img src="img/icon/查詢抽籤結果.jpg" alt="">
+                         <h2 class="d-md-none">查詢抽籤結果</h2>
+                    </div>
+                    <div class="card-right">
+                        <h2 class="d-none d-md-block text-center">查詢抽籤結果</h2>
+                        <p class="text-gray-500">即時揭示各階段各園「抽籤」結果。</p>
+                        <div>
+                            <div class="cardOutline-time">
+                                <div class="badge-time">第一階段</div>
+                                <p>114/3/15(六)<br><span>下午2:30 後</span></p>
+                            </div>
+                            <div class="cardOutline-time">
+                                <div class="badge-time">第二階段</div>
+                                <p>114/3/22(六)<br><span>下午2:30 後</span></p>
+                            </div>
+                        </div>
+                        <div class="card-bottom">
+                             <button type="button" class="btnRounded btn-special-200" data-bs-toggle="modal" data-bs-target="#CheckResultsModal">
+                                <p>查詢抽籤結果</p>
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                 </div>
+                 <div class="row mt-10">
+                    <div class="col-md-10 col-12 mx-auto">
+                        <a href="#" target="_blank" title="查看抽籤結果操作影片(另開新分頁)" class="cardVideo card-success-500">
+                            <i class="bi bi-play-btn"></i>
+                            <p>查看抽籤結果操作影片</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="cardRounded card-white flex-column-center" id="Reply">
+                    <div class="flex-row-center gap-5">
+                         <img src="img/icon/線上報到.放棄.jpg" alt="">
+                         <h2 class="d-md-none">線上報到/放棄</h2>
+                    </div>
+                    <div class="card-right">
+                        <h2 class="d-none d-md-block text-center">線上報到/放棄</h2>
+                        <p class="text-gray-500">正取者請於各階段下午4時前，完成報到手續。</p>
+                        <div>
+                            <div class="cardOutline-time">
+                                <div class="badge-time">第一階段</div>
+                                <p>114/3/15(六)<br><span>下午2:30 至 4:00</span></p>
+                            </div>
+                            <div class="cardOutline-time">
+                                <div class="badge-time">第二階段</div>
+                                <p>114/3/22(六)<br><span>下午2:30 至 4:00</span></p>
+                            </div>
+                        </div>
+                        <div class="card-bottom">
+                             <button type="button" class="btnRounded btn-primary-100" data-bs-toggle="modal" data-bs-target="#onlineReplyModal">
+                                <i class="bi bi-check-circle"></i>
+                                <p>線上報到</p>
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                            <button type="button" class="btnOutlineRounded btn-gray-500 mt-5" data-bs-toggle="modal" data-bs-target="#giveUpModal">
+                               <i class="bi bi-x-lg"></i>
+                                <p>放棄報到</p>
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                 </div>
+                 <div class="row g-5 mt-10">
+                    <div class="col-12 col-md-6 col-lg-5">
+                        <a href="#" target="_blank" title="線上報到操作影片(另開新分頁)" class="cardVideo card-Green">
+                            <i class="bi bi-play-btn"></i>
+                            <p>線上報到操作影片</p>
+                        </a>
+                    </div>
+                     <div class="col-12 col-md-6 col-lg-5">
+                         <a href="#" target="_blank" title="放棄報到操作影片(另開新分頁)" class="cardVideo card-gray-500">
+                            <i class="bi bi-play-btn"></i>
+                            <p>放棄報到操作影片</p>
+                        </a>
                     </div>
                 </div>
             </div>
         </section>
-
     </main>
 
-    <!-- 置頂按鈕 -->
-    <aside class="position-relative">
-      <button class="scroll-top-btn" type="button" aria-label="滾至最上方">
-          <i class="bi bi-arrow-up-short"></i>
-          <p>置頂</p>
-      </button>
-    </aside>
+     <aside id="fixed"></aside>
 
-  
     <footer id="footer"></footer>
+
+    <!-- 查詢抽籤結果 Modal -->
+    <div class="modal fade" id="CheckResultsModal" tabindex="-1" aria-labelledby="CheckResultsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+            <div class="modal-header bg-special-200">
+                <h3 class="modal-title text-gray-600" id="CheckResultsModalLabel">
+                    <img src="/img/icon/驗證盾牌.svg" alt="">
+                    查詢抽籤結果</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="card-label">
+                    <label for="step">階段 <span class="text-danger">*</span></label>
+                    <select id="step" class="form-select outline-form" required>
+                    <option value="all">全部</option>
+                    <option value="Admissions">招生辦理階段</option>
+                    <option value="FirstDraw">第一次抽籤結果</option>
+                    <option value="SecondDraw">第二次抽籤結果</option>
+                    </select>
+                </div>
+                <div class="card-label">
+                    <label for="kidID1">幼兒身分證字號(或居留證號) <span class="text-danger">*</span></label>
+                    <input type="text" id="kidID1" name="kidID" required  class="form-control" placeholder="請輸入幼兒身分證字號"  aria-label="請輸入幼兒身分證字號"/>
+                    
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="residenceNum" id="residenceNum1" value="居留證10碼">
+                        <label class="form-check-label" for="residenceNum1">居留證10碼</label>
+                    </div>
+                </div>
+                <div class="card-label">
+                    <label for="kidBirth1">幼兒生日 <span class="text-danger">*</span></label>
+                    <div class="flex-row-center flex-wrap gap-3">
+                        <span>民國</span>
+                        <select id="kidBirth1" class="form-select outline-form" required>
+                            <option value="">請選擇</option>
+                            <option value="112year">112</option>
+                            <option value="113year">113</option>
+                            <option value="114year">114</option>
+                        </select>
+                        <span>年</span>
+                        <select id="kidMonth1" class="form-select outline-form">
+                            <option value="">請選擇</option>
+                            <option value="1month">1</option>
+                            <option value="2month">2</option>
+                            <option value="3month">3</option>
+                            <option value="4month">4</option>
+                            <option value="5month">5</option>
+                            <option value="6month">6</option>
+                            <option value="7month">7</option>
+                            <option value="8month">8</option>
+                            <option value="9month">9</option>
+                            <option value="10month">10</option>
+                            <option value="11month">11</option>
+                            <option value="12month">12</option>
+                        </select>
+                        <span>月</span>
+                        <select class="form-select outline-form" id="kidDay1">
+                            <option value="">請選擇</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8">8</option>
+                            <option value="9">9</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                            <option value="13">13</option>
+                            <option value="14">14</option>
+                            <option value="15">15</option>
+                            <option value="16">16</option>
+                            <option value="17">17</option>
+                            <option value="18">18</option>
+                            <option value="19">19</option>
+                            <option value="20">20</option>
+                            <option value="21">21</option>
+                            <option value="22">22</option>
+                            <option value="23">23</option>
+                            <option value="24">24</option>
+                            <option value="25">25</option>
+                            <option value="26">26</option>
+                            <option value="27">27</option>
+                            <option value="28">28</option>
+                            <option value="29">29</option>
+                            <option value="30">30</option>
+                            <option value="31">31</option>
+                        </select>
+                        <span>日</span>
+                    </div>
+                    
+                </div>
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btnRounded btn-special-200">
+                    <i class="bi bi-search"></i>查詢
+                </button>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 線上報到 Modal -->
+    <div class="modal fade" id="onlineReplyModal" tabindex="-1" aria-labelledby="onlineReplyModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+            <div class="modal-header bg-special-200">
+                <h3 class="modal-title text-gray-600" id="onlineReplyModalLabel">
+                    <img src="/img/icon/驗證盾牌.svg" alt="">
+                    線上報到</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="card-label">
+                    <label for="kidID2">幼兒身分證字號(或居留證號) <span class="text-danger">*</span></label>
+                    <input type="text" id="kidID2" name="kidID" required  class="form-control" placeholder="請輸入幼兒身分證字號"  aria-label="請輸入幼兒身分證字號"/>
+                    
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="residenceNum" id="residenceNum2" value="居留證10碼">
+                        <label class="form-check-label" for="residenceNum2">居留證10碼</label>
+                    </div>
+                </div>
+                <div class="card-label">
+                    <label for="kidBirth2">幼兒生日 <span class="text-danger">*</span></label>
+                    <div class="flex-row-center flex-wrap gap-3">
+                        <span>民國</span>
+                        <select id="kidBirth2" class="form-select outline-form" required>
+                            <option value="">請選擇</option>
+                            <option value="112year">112</option>
+                            <option value="113year">113</option>
+                            <option value="114year">114</option>
+                        </select>
+                        <span>年</span>
+                        <select id="kidMonth2" class="form-select outline-form">
+                            <option value="">請選擇</option>
+                            <option value="1month">1</option>
+                            <option value="2month">2</option>
+                            <option value="3month">3</option>
+                            <option value="4month">4</option>
+                            <option value="5month">5</option>
+                            <option value="6month">6</option>
+                            <option value="7month">7</option>
+                            <option value="8month">8</option>
+                            <option value="9month">9</option>
+                            <option value="10month">10</option>
+                            <option value="11month">11</option>
+                            <option value="12month">12</option>
+                        </select>
+                        <span>月</span>
+                        <select class="form-select outline-form" id="kidDay2">
+                            <option value="">請選擇</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8">8</option>
+                            <option value="9">9</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                            <option value="13">13</option>
+                            <option value="14">14</option>
+                            <option value="15">15</option>
+                            <option value="16">16</option>
+                            <option value="17">17</option>
+                            <option value="18">18</option>
+                            <option value="19">19</option>
+                            <option value="20">20</option>
+                            <option value="21">21</option>
+                            <option value="22">22</option>
+                            <option value="23">23</option>
+                            <option value="24">24</option>
+                            <option value="25">25</option>
+                            <option value="26">26</option>
+                            <option value="27">27</option>
+                            <option value="28">28</option>
+                            <option value="29">29</option>
+                            <option value="30">30</option>
+                            <option value="31">31</option>
+                        </select>
+                        <span>日</span>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btnRounded btn-special-200">
+                    <i class="bi bi-search"></i>查詢
+                </button>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 放棄報到 Modal -->
+    <div class="modal fade" id="giveUpModal" tabindex="-1" aria-labelledby="giveUpModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-xl">
+            <div class="modal-content">
+            <div class="modal-header bg-success-200 text-white">
+                <div class="flex-column-start text-left">
+                    <h3 class="modal-title" id="giveUpModalLabel"><img src="/img/icon/Cancel registration.svg" alt="">放棄報到資格切結書</h3>
+                    <p>請詳細閱讀以下事項，以保障您的權益。</p>
+                </div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p class="fs-5 text-left">
+                    &nbsp;&nbsp; 依「新竹市115學年度公立幼兒園招生簡章」，幼兒倘同時錄取本市公立幼兒園及非營利幼兒園，僅限於一園報到；倘有重複錄取情形欲放棄「本市114學年度公立幼兒園原園直升或錄取資格」，請先詳閱以下說明：
+                    一、幼兒應符合下列情形之一者 <br>
+                    &nbsp;&nbsp;(一) 已具「公立幼兒園原園直升資格」欲放棄資格。<br>
+                    &nbsp;&nbsp;(二) 已具「公立幼兒園錄取資格(正取且完成報到)」欲放棄資格。<br>
+                    二、申請放棄幼兒園原園直升或錄取資格後，即喪失直升入園或錄取之資格，不得更改，請務必確認是否放棄！<br>
+                    三、因線上輸入資料有誤或不實，致生不利結果者，由資料輸入者自行承擔；若涉及刑事責任者移送司法機關究辦。
+                </p>
+            </div>
+            <div class="modal-footer bg-gray-100">
+                <div class="form-check agreeCheck-custom">
+                    <input class="form-check-input m-0" type="checkbox" name="agreeCheck" id="agreeCheck" value="我已詳細閱讀並同意上述內容">
+                    <label class="form-check-label" for="agreeCheck">我已詳細閱讀並同意上述內容</label>
+                </div>
+                <button type="button" class="btnRounded btn-gray-400">
+                    開始填寫放棄資料<i class="bi bi-arrow-right"></i>
+                </button>
+            </div>
+            </div>
+        </div>
+    </div>
 
     <!-- jQuery 3.6.4 -->
      <script src="node_modules/jquery/dist/jquery.min.js"></script>
     <!-- Bootstrap 5 -->
     <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 
-    <script>
-    function setProgress(circle, value) {
-    const circumference = 2 * Math.PI * 60; 
-    const offset = circumference * (1 - value);
-    circle.style.strokeDashoffset = offset;
-    }
 
-    document.querySelectorAll(".progress-container").forEach((el) => {
-    const value = parseFloat(el.dataset.progress);
-    const circle = el.querySelector(".progress-bar");
-    setTimeout(() => {
-        setProgress(circle, value);
-    }, 300); 
-    });
-
-    </script>
 
     <!-- 載入表頭表尾 -->
     <script>
         $(function(){
-            $("#header").load("./layout/header_ParentLogged.html");
+            $("#header").load("./layout/header.html");
             $("#footer").load("./layout/footer.html");
+            $("#fixed").load("./layout/fixed.html");
         });
     </script>
 
-    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/main.js"  defer></script>
 </body>
 </html>

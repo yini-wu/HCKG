@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./img/logo/HC_logo.png" type="image/png">
+    <title>資格審核系統 | 新竹市公共化幼兒園招生資訊網</title>
+    <meta name="keywords" content="新竹市, 公共化幼兒園, 幼兒園招生, 線上登記報名, 抽籤結果查詢, 報到回覆, 缺額查詢, 學前教育">
+    <meta name="description" content="新竹市公共化幼兒園招生資訊網，提供幼兒園招生線上登記報名與查詢、抽籤結果公告、報到回覆功能，並即時揭示新竹市各行政區登記人數及缺額情形，協助家長快速掌握招生資訊。">
+    
+    <meta property="og:title" content="新竹市公共化幼兒園招生資訊網｜線上登記、抽籤結果與缺額查詢">
+    <meta property="og:description" content="提供新竹市公共化幼兒園招生線上登記報名、抽籤結果查詢、報到回覆及各區即時缺額揭示，讓家長一次掌握完整招生資訊。">
+    <meta property="og:url" content="#">
+    <meta property="og:type" content="website">
+
+    <!-- <meta property="og:image" content="#"> -->
+
+    <link rel="stylesheet" href="css/all.css">
+
+  
+</head>
+<body class="bg-primary-200">
+    <header id="header" class="header"></header>
+     <section class="container d-none d-lg-block mt-10">
+        <div class="flex-row-center text-left gap-10">
+            <a href="#C" accesskey="C" tabindex="0" title="中央內容區 Alt + C">: : :</a>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item text-success-100 fw-medium">
+                        <a href="/index.html" class=" flex-row-center gap-3 "><i class="bi bi-house-door"></i>返回首頁</a>
+                    </li>
+                    <li class="breadcrumb-item text-success-100 fw-medium">
+                        <a href="manageLogin.html">登入</a>
+                    </li>
+                    <li class="breadcrumb-item active" aria-current="page">資格審核系統</li>
+                </ol>
+            </nav>
+        </div>
+        
+     </section>
+    <main>
+        <section class="container mt-10 ">
+           <section class="cardRounded2 card-white-filter">
+              <div class="row gap-5 gap-lg-0">
+                <div class="col-lg-3 col-12 card-label">
+                        <label for="name" class="form-label">幼生姓名</label>
+                        <input type="text" class="form-control" id="name" placeholder="請輸入幼生姓名">
+                </div>
+                <div class="col-lg-3 col-12 card-label">
+                        <label for="id" class="form-label">身分證字號</label>
+                        <input type="text" class="form-control" id="id" placeholder="請輸入身分證字號">
+                </div>
+                <div class="col-lg-2 col-12 card-label">
+                    <label for="status">審核狀態</label>
+                    <select id="status" class="form-select outline-form" required>
+                        <option value="">請選擇</option>
+                        <option value="pending">未審核</option>
+                        <option value="pass">通過</option>
+                        <option value="nopass">不通過</option>
+                        <option value="returned">退回補件</option>
+                        <option value="not_uploaded">未上傳</option>
+                    </select>
+                </div>
+                <div class="col-lg-4 col-12 d-flex align-items-end gap-4">
+                    <button type="submit" class="btnRounded btn-primary-100">
+                      <i class="bi bi-search"></i>查詢
+                    </button>
+                    <button type="submit" class="btnOutlineRounded btn-gray-500">
+                      <i class="bi bi-download"></i>匯出
+                    </button>
+                </div>
+                
+              </div>
+           </section>
+           <table class="table table-striped mt-10 table-success-500">
+                <thead>
+                    <tr>
+                        <th scope="col">項次</th>
+                        <th scope="col">姓名</th>
+                        <th scope="col">身分證</th>
+                        <th scope="col">年齡</th>
+                        <th scope="col">身分別</th>
+                        <th scope="col">申請時間</th>
+                        <th scope="col">生日</th>
+                        <th scope="col">審核狀態</th>
+                        <th scope="col">審核</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th data-label="項次" scope="row"><span class="content"><span class="fw-bold">1</span></span></th>
+                        <td data-label="姓名"><span class="content"><span class="fw-bold">王大明</span></span></td>
+                        <td data-label="身分證"><span class="content"><span class="fw-bold">A123456789</span></span></td>
+                        <td data-label="年齡"><span class="content"><span class="fw-bold">4</span></span></td>
+                        <td data-label="身分別"><span class="content"><div class="btnSquare2 btn-gray-100">4歲-特殊境遇家庭子女(學區內)</div></span></td>
+                        <td data-label="申請時間"><span class="content"><span class="fw-bold">114/04/21</span></span></td>
+                        <td data-label="生日"><span class="content"><span class="fw-bold">109/09/02</span></span></td>
+                        <td data-label="審核狀態"><span class="content">
+                            <div class="btnPill-small btn-success-200 btn-flex"><i class="bi bi-clock"></i>未審核</div>
+                        </span></td>
+                        <td data-label="審核">
+                             <span class="content">
+                                <button type="button" class="btnRounded btn-primary-100">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                             </span>
+                        </td>
+                    </tr>
+                     <tr>
+                        <th data-label="項次" scope="row"><span class="content"><span class="fw-bold">1</span></span></th>
+                        <td data-label="姓名"><span class="content"><span class="fw-bold">楊小佑</span></span></td>
+                        <td data-label="身分證"><span class="content"><span class="fw-bold">A160779929</span></span></td>
+                        <td data-label="年齡"><span class="content"><span class="fw-bold">3</span></span></td>
+                        <td data-label="身分別"><span class="content"><div class="btnSquare2 btn-gray-100">3歲一般幼兒(不限學區)</div></span></td>
+                        <td data-label="申請時間"><span class="content"><span class="fw-bold">114/04/21</span></span></td>
+                        <td data-label="生日"><span class="content"><span class="fw-bold">109/09/02</span></span></td>
+                        <td data-label="審核狀態"><span class="content">
+                            <div class="btnPill-small btn-gray-100 btn-flex "><i class="bi bi-file-x"></i>未上傳</div>
+                        </span></td>
+                        <td data-label="審核">
+                            <span class="content">
+                                <button type="button" class="btnRounded btn-primary-100">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                            </span>
+                        </td>
+                    </tr>
+                     <tr>
+                        <th data-label="項次" scope="row"><span class="content"><span class="fw-bold">3</span></span></th>
+                        <td data-label="姓名"><span class="content"><span class="fw-bold">楊小佑</span></span></td>
+                        <td data-label="身分證"><span class="content"><span class="fw-bold">A123456789</span></span></td>
+                        <td data-label="年齡"><span class="content"><span class="fw-bold">5</span></span></td>
+                        <td data-label="身分別"><span class="content"><div class="btnSquare2 btn-gray-100">5歲-原住民(不限學區)</div></span></td>
+                        <td data-label="申請時間"><span class="content"><span class="fw-bold">114/04/21</span></span></td>
+                        <td data-label="生日"><span class="content"><span class="fw-bold">109/09/02</span></span></td>
+                        <td data-label="審核狀態"><span class="content"><div class="btnPill-small btn-special-100 btn-flex"><i class="bi bi-check-circle"></i>通過</div></span></td>
+                        <td data-label="審核">
+                            <span class="content">
+                                <button type="button" class="btnRounded btn-primary-100">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                            </span>
+                        </td>
+                    </tr>
+                     <tr>
+                        <th data-label="項次" scope="row"><span class="content"><span class="fw-bold">4</span></span></th>
+                        <td data-label="姓名"><span class="content"><span class="fw-bold">楊小佑</span></span></td>
+                        <td data-label="身分證"><span class="content"><span class="fw-bold">A123456789</span></span></td>
+                        <td data-label="年齡"><span class="content"><span class="fw-bold">5</span></span></td>
+                        <td data-label="身分別"><span class="content"><div class="btnSquare2 btn-gray-100">5歲一般幼兒(學區外)</div></span></td>
+                        <td data-label="申請時間"><span class="content"><span class="fw-bold">114/04/21</span></span></td>
+                        <td data-label="生日"><span class="content"><span class="fw-bold">109/09/02</span></span></td>
+                        <td data-label="審核狀態"><span class="content"><div class="btnPill-small btn-success-500 btn-flex"><i class="bi bi-arrow-clockwise"></i>退回補件</div></span></td>
+                        <td data-label="審核">
+                            <span class="content">
+                                <button type="button" class="btnRounded btn-primary-100">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                            </span>
+                            
+                        </td>
+                    </tr>
+                     <tr>
+                        <th data-label="項次" scope="row"><span class="content"><span class="fw-bold">5</span></span></th>
+                        <td data-label="姓名"><span class="content"><span class="fw-bold">楊小佑</span></span></td>
+                        <td data-label="身分證"><span class="content"><span class="fw-bold">A123456789</span></span></td>
+                        <td data-label="年齡"><span class="content"><span class="fw-bold">4</span></span></td>
+                        <td data-label="身分別"><span class="content"><div class="btnSquare2 btn-gray-100">4歲-特殊境遇家庭子女(學區內)</div></span></td>
+                        <td data-label="申請時間"><span class="content"><span class="fw-bold">114/04/21</span></span></td>
+                        <td data-label="生日"><span class="content"><span class="fw-bold">109/09/02</span></span></td>
+                        <td data-label="審核狀態"><span class="content"><div class="btnPill-small btn-red btn-flex"><i class="bi bi-x-circle"></i>不通過</div></span></td>
+                        <td data-label="審核">
+                            <span class="content">
+                                <button type="button" class="btnRounded btn-primary-100">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                            </span>
+                        </td>
+                    </tr>
+                                   
+                
+                </tbody>
+            </table>
+
+            <a class="btn-backText" href="javascript:history.back();"><i class="bi bi-arrow-left"></i>返回首頁</a>
+        </section>
+       
+    </main>
+
+    
+
+    <footer id="footer"></footer>
+
+  
+    
+    <!-- jQuery 3.6.4 -->
+     <script src="node_modules/jquery/dist/jquery.min.js"></script>
+    <!-- Bootstrap 5 -->
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+    <!-- 載入表頭表尾 -->
+    <script>
+        $(function(){
+            $("#header").load("./layout/manageHeader.html");
+            $("#footer").load("./layout/footer.html");
+            $("#fixed").load("./layout/fixed.html");
+        });
+    </script>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+
+<!-- 置頂按鈕 -->
+    <aside class="position-relative">
+      <!-- 智能小幫手按鈕 -->
+       <div class="chatbot-box">
+          <p class="chatbot-title">有需要<br>幫忙的嗎？</p>
+          <button class="chatbot-toggle-btn chatbot-avatars" type="button" data-bs-toggle="collapse" data-bs-target="#chatbot-toggle" aria-expanded="false" aria-controls="chatbot-toggle" aria-label="打開AI客服"></button>
+       </div>
+        <!-- 聊天視窗 -->
+      <div class="collapse chatbot-container" id="chatbot-toggle" data-bs-parent="body">
+          <div class="chatbot-header">
+            <div class="flex-row-center gap-5">
+              <img src="/img/icon/客服/期待小眼神.png" alt="">
+              <div class="text-white text-start">
+                <p class="fw-bold fs-5 fs-lg-3">種子小夥伴 AI客服</p>
+                <p>在線為你解答</p>
+              </div>
+              
+            </div>
+            <button class="btn btn-sm btn-light" type="button" data-bs-toggle="collapse" data-bs-target="#chatbot-toggle">
+                ⨉
+            </button>
+          </div>
+          <div class="chatbot-body" id="chatMessages">
+              <!-- 訊息一 -->
+              <div class="message-start">
+                  <p class="chat-message chat-white">您好！我是新竹市公立暨非營利幼兒園招生客服 AI。很高興為您服務！請問有什麼我可以幫您的嗎？ </p>
+                  <time class="ChatMessageTime">
+                    <i class="bi bi-clock"></i>
+                    <span>下午04:51</span>
+                  </time>
+              </div>
+              <!-- 我的訊息 -->
+              <!-- <div class="message-end">
+                  <p class="chat-message chat-primary-100">我想詢問甚麼時候開放2歲幼兒招生</p>
+                  <time class="ChatMessageTime">
+                    <i class="bi bi-clock"></i>
+                    <span>下午04:52</span>
+                  </time>
+              </div> -->
+              
+          </div>
+          <div class="chatbot-footer">
+              <input type="text" class="form-control" id="chatInput" placeholder="請輸入您的問題..." aria-label="輸入想詢問的問題">
+              <button id="sendBtn" class="btn-send" disabled><i class="bi bi-send"></i></button>
+          </div>
+      </div>
+    <!-- 置頂按鈕 -->
+      <button class="scroll-top-btn" type="button" aria-label="滾至最上方">
+          <i class="bi bi-arrow-up-short fs-3"></i>
+      </button>
+    </aside>
+

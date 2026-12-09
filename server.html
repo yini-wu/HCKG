@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./img/logo/HC_logo.png" type="image/png">
+    <title>登記查詢選擇 | 新竹市公共化幼兒園招生資訊網</title>
+    <meta name="keywords" content="新竹市, 公共化幼兒園, 幼兒園招生, 線上登記報名, 抽籤結果查詢, 報到回覆, 缺額查詢, 學前教育">
+    <meta name="description" content="新竹市公共化幼兒園招生資訊網，提供幼兒園招生線上登記報名與查詢、抽籤結果公告、報到回覆功能，並即時揭示新竹市各行政區登記人數及缺額情形，協助家長快速掌握招生資訊。">
+    
+    <meta property="og:title" content="新竹市公共化幼兒園招生資訊網｜線上登記、抽籤結果與缺額查詢">
+    <meta property="og:description" content="提供新竹市公共化幼兒園招生線上登記報名、抽籤結果查詢、報到回覆及各區即時缺額揭示，讓家長一次掌握完整招生資訊。">
+    <meta property="og:url" content="#">
+    <meta property="og:type" content="website">
+
+    <!-- <meta property="og:image" content="#"> -->
+
+    <link rel="stylesheet" href="css/all.css">
+
+  
+</head>
+<body>
+    <header id="header" class="header"></header>
+     <section class="container d-none d-lg-block mt-10">
+        <div class="flex-row-center text-left gap-10">
+            <a href="#C" accesskey="C" tabindex="0" title="中央內容區 Alt + C">: : :</a>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item text-success-100 fw-medium">
+                        <a href="/index.html" class=" flex-row-center gap-3"><i class="bi bi-house-door"></i>返回首頁</a>
+                    </li>
+                    <li class="breadcrumb-item active" aria-current="page">登記查詢選擇</li>
+                </ol>
+            </nav>
+        </div>
+        
+     </section>
+    <main>
+        <section class="container">
+            <div class="row flex-center-center mt-5 mt-lg-0">
+                <div class="col-12 col-lg-8 text-success-200">
+                    <h2 class="fw-bold fs-4 fs-lg-2">請選擇服務項目</h2>
+                    <p>歡迎使用新竹市公立幼兒園線上作業系統，請依照您的需求點選下方功能。</p>
+                </div>
+            </div>
+            <section class="mt-lg-15 mt-10 flex-column-center gap-10 gap-lg-12">
+                 <div class="grid grid-lg-11">
+                   <button class="cardOutlineRounded card-success-200" data-bs-toggle="modal" data-bs-target="#onlineRegistrationModal">
+                            <img src="/img/icon/線上登記.svg" alt="" class="p-4">
+                            <div class="card-right">
+                                <div class="text-left">
+                                    <p class="card-title">線上登記</p>
+                                    <p class="card-subtitle">家長可直接線上填寫資料報名，免去現場排隊。支援身分證字號或居留證號登入。</p>
+                                </div>
+                                <div class="text-success-200 card-bottom">
+                                    <p>立即前往</p>
+                                    <i class="bi bi-arrow-right"></i>
+                                </div>
+                            </div>
+                            <div class="card-mark mark-success-200">報名期間開放</div>
+                        </button>
+                    <button class="cardOutlineRounded card-success-500" data-bs-toggle="modal" data-bs-target="#RegistrationInformationModal">
+                            <img src="/img/icon/登記資料查詢.svg" alt="" class="p-2">
+                            <div class="card-right">
+                                <div class="text-left">
+                                    <p class="card-title">登記資料查詢</p>
+                                    <p class="card-subtitle">已完成報名者，可在此查詢登記狀態、取消登記或下載報名確認單。</p>
+                                </div>
+                                <div class="text-success-500 card-bottom">
+                                    <p>身分驗證查詢</p>
+                                    <i class="bi bi-arrow-right"></i>
+                                </div>
+                            </div>
+                        </button>
+                </div>
+                <div class="grid grid-lg-11">
+                   <button class="cardOutlineRounded card-success-300" data-bs-toggle="modal" data-bs-target="#ManualReviewModal">
+                            <img src="/img/icon/人工審核查詢.svg" alt="" class="p-4">
+                            <div class="card-right">
+                                <div class="text-left">
+                                    <p class="card-title">人工審核查詢</p>
+                                    <p class="card-subtitle">查詢無法自動查驗及特殊資格者之審核進度。</p>
+                                </div>
+                                <div class="text-success-300 card-bottom">
+                                    <p>身分驗證查詢</p>
+                                    <i class="bi bi-arrow-right"></i>
+                                </div>
+                            </div>
+                        </button>
+                    <button class="cardOutlineRounded card-success-600" data-bs-toggle="modal" data-bs-target="#TagChildModal">
+                            <img src="/img/icon/綁籤幼兒.svg" alt="" class="p-2">
+                            <div class="card-right">
+                                <div class="text-left">
+                                    <p class="card-title">綁籤幼兒申請或查詢</p>
+                                    <p class="card-subtitle">雙胞胎/多胞胎/同學齡兄弟姊妹，申請綁籤及查詢。</p>
+                                </div>
+                                <div class="text-success-600 card-bottom">
+                                    <p>申請與查詢</p>
+                                    <i class="bi bi-arrow-right"></i>
+                                </div>
+                            </div>
+                        </button>
+                </div>
+            </section>
+        </section>
+        <section class="container mt-10 mt-lg-15 p-10">
+            <div class="flex-row-center mb-5 gap-5">
+                <img src="/img/icon/招生對象資格.svg" class="p-3" alt="">
+                <p class="fw-bold text-gray-600 fs-lg-4 fs-5 ">招生對象資格</p>
+            </div>
+            <div class="grid grid-rows-66">
+                <div class="cardRounded-medium card-success-100">
+                        <div class="flex-row-center gap-5">
+                            <img src="/img/icon/年齡範圍.svg" alt="">
+                            <p class="fw-bold text-success-100 fs-lg-5 ">年齡範圍</p>
+                        </div>
+                        <ul>
+                            <li>2歲以上至國民小學前之適齡幼兒</li>
+                        </ul>
+                        <p class="cardRounded-small card-white">出生時間：109年9月2日 至 113年9月1日</p>
+                    </div>
+                    <div class="cardRounded-medium card-success-400">
+                        <div class="flex-row-center gap-5 ">
+                            <img src="/img/icon/資格條件.svg" alt="">
+                            <p class="fw-bold text-success-400 fs-lg-5 ">資格條件</p>
+                             <a href="document/115新竹公立暨非營利幼兒園 - 招生簡章.pdf" class="ms-auto btnSquare2 btn-success-400" download="115新竹公立暨非營利幼兒園 - 招生簡章.pdf">
+                                    <i class="bi bi-file-earmark-arrow-down"></i>
+                                    <span>簡章下載</span>
+                                </a>
+                        </div>
+                        <ul>
+                            <li>第1階段 - 優先入園資格生 (資格順位請參閱簡章 表6、表3)</li>
+                            <li>第2階段 - 一般幼生</li>
+                            <li>第3階段 - 備取辦理</li>
+                        </ul>
+                    </div>
+                    
+                
+            </div>
+        </section>
+        <section class="container mt-10 mt-lg-15">
+            <div class="accordion accordion-flush" id="accordionFlushExample">
+                <div class="accordion-item kidsOrder">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                            <img src="./img/icon/招生登記資格及順位表.svg" alt=""><span class="fs-5 fs-lg-4 fw-bold">招生登記資格及順位表</span>
+                        </button>
+                    </h2>
+                    <div id="flush-collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionkidsOrder">
+                    
+                    <ul class="tabNav mb-lg-10 mb-5" data-prefix="kidsOrder" role="tablist">
+                        <li class="btnSquare btnWhite current " tabindex="0"  aria-selected="true" aria-label="顯示2歲專班" role="tab">2歲專班</li>
+                        <li class="btnSquare btnWhite " tabindex="-1" aria-selected="false" aria-label="顯示3-5歲班" role="tab">3-5歲班</li>
+                    </ul>
+                    <div class="tabContent w-100">
+                        <!-- 2歲專班 -->
+                        <div class="list current" role="tabpanel">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">錄取順序</th>
+                                        <th scope="col">對象資格說明</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">1</span></th>
+                                        <td data-label="對象資格說明"><span class="content">2歲法定需要協助幼兒：低收入戶子女；中低收入戶子女；身心障礙幼兒；<br>原住民幼兒；特殊境遇家庭子女；中度以上身心障礙者子女。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">2</span></th>
+                                        <td data-label="對象資格說明"><span class="content">2歲經社會處轉介安置者。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">3</span></th>
+                                        <td data-label="對象資格說明"><span class="content">2歲為輕度身心障礙者子女;<br>2歲現役軍人子女。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">4</span></th>
+                                        <td data-label="對象資格說明"><span class="content">2歲為教職員工子女及孫子女。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">5</span></th>
+                                        <td data-label="對象資格說明"><span class="content">2歲雙胞胎家庭幼兒及家庭子女數3名以上之幼兒；<br>2歲單親家庭幼兒，且家戶年所得低於40萬元以下者之幼兒；<br>2歲隔代教養之幼兒。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">6</span></th>
+                                        <td data-label="對象資格說明"><span class="content">父或母一方為外國籍(包括大陸配偶)，且家戶年所得低於40萬元以下者之2歲幼兒。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">7</span></th>
+                                        <td data-label="對象資格說明"><span class="content">2歲家有兄弟姊妹於新學年度(115年8月1日)仍就讀本園之幼兒。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">8</span></th>
+                                        <td data-label="對象資格說明"><span class="content">2歲設籍於本市之幼兒。</span></td>
+                                    </tr>
+                                   <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">9</span></th>
+                                        <td data-label="對象資格說明"><span class="content">2歲具跨縣市戶籍之幼兒。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">10</span></th>
+                                        <td data-label="對象資格說明"><span class="content">2歲居留本市之非中華民國國籍、華裔幼兒。</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <!-- 3-5歲班 -->
+                        <div class="list" role="tabpanel" hidden>
+                           <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">錄取順序</th>
+                                        <th scope="col">對象資格說明</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">1</span></th>
+                                        <td data-label="對象資格說明"><span class="content">3-5歲法定需要協助幼兒：低收入戶子女；中低收入戶子女；身心障礙幼兒；<br>原住民幼兒；特殊境遇家庭子女；中度以上身心障礙者子女。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">2</span></th>
+                                        <td data-label="對象資格說明"><span class="content">3-5歲經社會處轉介安置之幼兒。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">3</span></th>
+                                        <td data-label="對象資格說明"><span class="content">3-5歲為輕度身心障礙者子女；<br>3-5歲現役軍人子女。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">4</span></th>
+                                        <td data-label="對象資格說明"><span class="content">3-5歲為教職員工子女及孫子女。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">5</span></th>
+                                        <td data-label="對象資格說明"><span class="content">3-5歲雙胞胎家庭幼兒及家庭子女數3名以上之幼兒；<br>3-5歲單親家庭幼兒，且家戶年所得低於40萬元以下者之幼兒；<br>3-5歲隔代教養之幼兒。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">6</span></th>
+                                        <td data-label="對象資格說明"><span class="content">父或母一方為外國籍(包括大陸配偶)，且家戶年所得低於40萬元以下者之3-5歲幼兒。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">7</span></th>
+                                        <td data-label="對象資格說明"><span class="content">3-5歲家有兄弟姊妹於新學年度(115年8月1日)仍就讀本園之幼兒。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">8</span></th>
+                                        <td data-label="對象資格說明"><span class="content">5歲設籍於本市之幼兒。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">9</span></th>
+                                        <td data-label="對象資格說明"><span class="content">4歲設籍於本市之幼兒。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">10</span></th>
+                                        <td data-label="對象資格說明"><span class="content">3歲設籍於本市之幼兒。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">11</span></th>
+                                        <td data-label="對象資格說明"><span class="content">5歲具跨縣市戶籍之幼兒。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">12</span></th>
+                                        <td data-label="對象資格說明"><span class="content">4歲具跨縣市戶籍之幼兒。</span></td>
+                                    </tr>
+                                     <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">13</span></th>
+                                        <td data-label="對象資格說明"><span class="content">3歲具跨縣市戶籍之幼兒。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">14</span></th>
+                                        <td data-label="對象資格說明"><span class="content">5歲居留本市之非中華民國國籍、華裔幼兒。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">15</span></th>
+                                        <td data-label="對象資格說明"><span class="content">4歲居留本市之非中華民國國籍、華裔幼兒。</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th data-label="錄取順序" scope="row"><span class="content">16</span></th>
+                                        <td data-label="對象資格說明"><span class="content">3歲居留本市之非中華民國國籍、華裔幼兒。</span></td>
+                                    </tr>
+                                   
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <div class="cardRounded-medium card-gray-100">
+                        <p class="text-gray-600 fw-bold">備註：</p>
+                        <ul>
+                            <li>詳細線上登記說明請參閱招生簡章【表2】。</li>
+                        </ul>
+
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+  
+    <aside id="fixed"></aside>
+    <footer id="footer"></footer>
+
+    <!-- 線上登記 Modal -->
+    <div class="modal fade" id="onlineRegistrationModal" tabindex="-1" aria-labelledby="onlineRegistrationModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+            <div class="modal-content">
+            <div class="modal-header bg-success-200 text-white">
+                <div class="flex-column-start text-left">
+                    <h3 class="modal-title" id="onlineRegistrationModalLabel"><img src="/img/icon/document_white.svg" alt="">登記同意書</h3>
+                    <p>請詳細閱讀以下事項，以保障您的權益。</p>
+                </div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p class="fs-5 text-left">
+                    一、依據新竹市政府教育局公告「新竹市115學年度公立幼兒園招生簡章」辦理。<br>
+                    二、申請人（即幼兒家長或監護人）保證所填資料均屬實，若有偽造、變造或不實情事，願負法律責任，並取消錄取資格。<br>
+                    三、每一幼兒於每一登記階段以登記一園為限（含本市公立幼兒園及非營利幼兒園）。若重複報名，將取消其登記資格。<br>
+                    四、請確認您已符合相關優先入園資格（如低收入戶、中低收入戶、身心障礙幼兒等），並已備妥相關證明文件電子檔以上傳系統。<br>
+                    五、本系統於線上登記期間提供線上登記、查詢及取消登記幼兒園之功能，系統關閉後將無法進行任何操作。登記後請務必注意抽籤結果，抽籤完畢後，如未依規定時間報到，視同放棄錄取資格。<br>
+                    六、本系統將蒐集您的個人資料（包含姓名、身分證字號、聯絡方式等），僅供本次招生作業及後續教育局相關通知使用，不作其他用途。<br>
+                    社政資料包含:符合各優先入園身分幼兒之姓名、出生年月日及身分證統一編號<br>
+                    戶政資料包含:設籍於本市之2-5歲幼兒及全戶人口姓名及身分證統一編號<br>
+                    教育資料包含:就讀公立幼兒園身心障礙幼兒之姓名、出生年月日及身分證統一編號
+                </p>
+            </div>
+            <div class="modal-footer bg-gray-100">
+                <div class="form-check agreeCheck-custom">
+                    <input class="form-check-input m-0" type="checkbox" name="agreeCheck" id="agreeCheck" value="我已詳細閱讀並同意上述內容">
+                    <label class="form-check-label" for="agreeCheck">我已詳細閱讀並同意上述內容</label>
+                </div>
+                <button type="button" class="btnRounded btn-gray-400">
+                    開始填寫報名資料<i class="bi bi-arrow-right"></i>
+                </button>
+                <!-- 後續填寫報名頁往apply_form.html -->
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 登記資料查詢 Modal -->
+    <div class="modal fade" id="RegistrationInformationModal" tabindex="-1" aria-labelledby="RegistrationInformationModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+            <div class="modal-header bg-special-200">
+                <h3 class="modal-title text-gray-600" id="RegistrationInformationModalLabel">
+                    <img src="/img/icon/驗證盾牌.svg" alt="">
+                    登記資料查詢</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="card-label">
+                    <label for="kidID3">幼兒身分證字號(或居留證號) <span class="text-danger">*</span></label>
+                    <input type="text" id="kidID3" name="kidID" required  class="form-control" placeholder="請輸入幼兒身分證字號"  aria-label="請輸入幼兒身分證字號"/>
+                    
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="residenceNum3" id="residenceNum3" value="居留證10碼">
+                        <label class="form-check-label" for="residenceNum3">居留證10碼</label>
+                    </div>
+                </div>
+                <div class="card-label">
+                    <label for="kidBirth3">幼兒生日 <span class="text-danger">*</span></label>
+                    <div class="flex-row-center flex-wrap gap-3">
+                        <span>民國</span>
+                        <select id="kidBirth3" class="form-select outline-form" required>
+                            <option value="">請選擇</option>
+                            <option value="112year">112</option>
+                            <option value="113year">113</option>
+                            <option value="114year">114</option>
+                        </select>
+                        <span>年</span>
+                        <select id="kidMonth3" class="form-select outline-form">
+                            <option value="">請選擇</option>
+                            <option value="1month">1</option>
+                            <option value="2month">2</option>
+                            <option value="3month">3</option>
+                            <option value="4month">4</option>
+                            <option value="5month">5</option>
+                            <option value="6month">6</option>
+                            <option value="7month">7</option>
+                            <option value="8month">8</option>
+                            <option value="9month">9</option>
+                            <option value="10month">10</option>
+                            <option value="11month">11</option>
+                            <option value="12month">12</option>
+                        </select>
+                        <span>月</span>
+                        <select class="form-select outline-form" id="kidDay3">
+                            <option value="">請選擇</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8">8</option>
+                            <option value="9">9</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                            <option value="13">13</option>
+                            <option value="14">14</option>
+                            <option value="15">15</option>
+                            <option value="16">16</option>
+                            <option value="17">17</option>
+                            <option value="18">18</option>
+                            <option value="19">19</option>
+                            <option value="20">20</option>
+                            <option value="21">21</option>
+                            <option value="22">22</option>
+                            <option value="23">23</option>
+                            <option value="24">24</option>
+                            <option value="25">25</option>
+                            <option value="26">26</option>
+                            <option value="27">27</option>
+                            <option value="28">28</option>
+                            <option value="29">29</option>
+                            <option value="30">30</option>
+                            <option value="31">31</option>
+                        </select>
+                        <span>日</span>
+                    </div>
+                    
+                </div>
+                <div class="card-label">
+                    <label for="guardianID3">監護人身分證後4碼 <span class="text-danger">*</span></label>
+                    <input type="number" id="guardianID3" name="kidID" required  class="form-control" placeholder="請輸入申請人身分證後4碼"  aria-label="請輸入申請人身分證後4碼"/>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btnRounded btn-special-200">
+                    <i class="bi bi-search"></i>查詢
+                </button>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 人工審核查詢 Modal -->
+    <div class="modal fade" id="ManualReviewModal" tabindex="-1" aria-labelledby="ManualReviewModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+            <div class="modal-header bg-special-200">
+                <h3 class="modal-title text-gray-600" id="ManualReviewModalLabel">
+                    <img src="/img/icon/驗證盾牌.svg" alt="">
+                    人工審核查詢</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="card-label">
+                    <label for="kidID4">幼兒身分證字號(或居留證號) <span class="text-danger">*</span></label>
+                    <input type="text" id="kidID4" name="kidID" required  class="form-control" placeholder="請輸入幼兒身分證字號"  aria-label="請輸入幼兒身分證字號"/>
+                    
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="residenceNum" id="residenceNum4" value="居留證10碼">
+                        <label class="form-check-label" for="residenceNum4">居留證10碼</label>
+                    </div>
+                </div>
+                <div class="card-label">
+                    <label for="kidBirth4">幼兒生日 <span class="text-danger">*</span></label>
+                    <div class="flex-row-center flex-wrap gap-3">
+                        <span>民國</span>
+                        <select id="kidBirth4" class="form-select outline-form" required>
+                            <option value="">請選擇</option>
+                            <option value="112year">112</option>
+                            <option value="113year">113</option>
+                            <option value="114year">114</option>
+                        </select>
+                        <span>年</span>
+                        <select id="kidMonth4" class="form-select outline-form">
+                            <option value="">請選擇</option>
+                            <option value="1month">1</option>
+                            <option value="2month">2</option>
+                            <option value="3month">3</option>
+                            <option value="4month">4</option>
+                            <option value="5month">5</option>
+                            <option value="6month">6</option>
+                            <option value="7month">7</option>
+                            <option value="8month">8</option>
+                            <option value="9month">9</option>
+                            <option value="10month">10</option>
+                            <option value="11month">11</option>
+                            <option value="12month">12</option>
+                        </select>
+                        <span>月</span>
+                        <select class="form-select outline-form" id="kidDay4">
+                            <option value="">請選擇</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8">8</option>
+                            <option value="9">9</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                            <option value="13">13</option>
+                            <option value="14">14</option>
+                            <option value="15">15</option>
+                            <option value="16">16</option>
+                            <option value="17">17</option>
+                            <option value="18">18</option>
+                            <option value="19">19</option>
+                            <option value="20">20</option>
+                            <option value="21">21</option>
+                            <option value="22">22</option>
+                            <option value="23">23</option>
+                            <option value="24">24</option>
+                            <option value="25">25</option>
+                            <option value="26">26</option>
+                            <option value="27">27</option>
+                            <option value="28">28</option>
+                            <option value="29">29</option>
+                            <option value="30">30</option>
+                            <option value="31">31</option>
+                        </select>
+                        <span>日</span>
+                    </div>
+                    
+                </div>
+                <div class="card-label">
+                    <label for="guardianID4">監護人身分證後4碼 <span class="text-danger">*</span></label>
+                    <input type="number" id="guardianID4" name="kidID" required  class="form-control" placeholder="請輸入申請人身分證後4碼"  aria-label="請輸入申請人身分證後4碼"/>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btnRounded btn-special-200">
+                    <i class="bi bi-search"></i>查詢
+                </button>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 綁籤幼兒申請/查詢 Modal -->
+    <div class="modal fade" id="TagChildModal" tabindex="-1" aria-labelledby="TagChildModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-special-200">
+                    <h3 class="modal-title text-gray-600" id="TagChildModalLabel">
+                        <img src="/img/icon/驗證盾牌.svg" alt="">
+                        綁籤幼兒申請/查詢</h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="cardOutline-notion card-success-600">
+                        <i class="bi bi-exclamation-circle"></i>
+                        <p><span class="fw-bold">請先輸入其中一位已『線上登記』幼兒資料。</span><br>綁籤功能需先完成個別幼兒登記，方可進行綁定。</p>
+                    </div>
+                    <div class="card-label">
+                        <label for="kidID5">幼兒身分證字號(或居留證號) <span class="text-danger">*</span></label>
+                        <input type="text" id="kidID5" name="kidID" required  class="form-control" placeholder="請輸入幼兒身分證字號"  aria-label="請輸入幼兒身分證字號"/>
+                        
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" name="residenceNum" id="residenceNum5" value="居留證10碼">
+                            <label class="form-check-label" for="residenceNum5">居留證10碼</label>
+                        </div>
+                    </div>
+                    <div class="card-label">
+                        <label for="kidBirth5">幼兒生日 <span class="text-danger">*</span></label>
+                        <div class="flex-row-center flex-wrap gap-3">
+                            <span>民國</span>
+                            <select id="kidBirth5" class="form-select outline-form" required>
+                                <option value="">請選擇</option>
+                                <option value="112year">112</option>
+                                <option value="113year">113</option>
+                                <option value="114year">114</option>
+                            </select>
+                            <span>年</span>
+                            <select id="kidMonth5" class="form-select outline-form">
+                                <option value="">請選擇</option>
+                                <option value="1month">1</option>
+                                <option value="2month">2</option>
+                                <option value="3month">3</option>
+                                <option value="4month">4</option>
+                                <option value="5month">5</option>
+                                <option value="6month">6</option>
+                                <option value="7month">7</option>
+                                <option value="8month">8</option>
+                                <option value="9month">9</option>
+                                <option value="10month">10</option>
+                                <option value="11month">11</option>
+                                <option value="12month">12</option>
+                            </select>
+                            <span>月</span>
+                            <select class="form-select outline-form" id="kidDay5">
+                                <option value="">請選擇</option>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                                <option value="11">11</option>
+                                <option value="12">12</option>
+                                <option value="13">13</option>
+                                <option value="14">14</option>
+                                <option value="15">15</option>
+                                <option value="16">16</option>
+                                <option value="17">17</option>
+                                <option value="18">18</option>
+                                <option value="19">19</option>
+                                <option value="20">20</option>
+                                <option value="21">21</option>
+                                <option value="22">22</option>
+                                <option value="23">23</option>
+                                <option value="24">24</option>
+                                <option value="25">25</option>
+                                <option value="26">26</option>
+                                <option value="27">27</option>
+                                <option value="28">28</option>
+                                <option value="29">29</option>
+                                <option value="30">30</option>
+                                <option value="31">31</option>
+                            </select>
+                            <span>日</span>
+                        </div>
+                        
+                    </div>
+                    <div class="card-label">
+                        <label for="guardianID5">監護人身分證後4碼 <span class="text-danger">*</span></label>
+                        <input type="number" id="guardianID5" name="kidID" required  class="form-control" placeholder="請輸入申請人身分證後4碼"  aria-label="請輸入申請人身分證後4碼"/>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btnRounded btn-special-200">
+                        <i class="bi bi-search"></i>查詢
+                    </button>
+                    <button type="button" class="border-0 bg-transparent link-hover" data-bs-toggle="modal" data-bs-target="#onlineRegistrationModal">
+                        尚未個別登記？<span class="text-success-200">立即前往『線上登記』</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+
+    
+    <!-- jQuery 3.6.4 -->
+     <script src="node_modules/jquery/dist/jquery.min.js"></script>
+    <!-- Bootstrap 5 -->
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+    <!-- 載入表頭表尾 -->
+    <script>
+        $(function(){
+            $("#header").load("./layout/header.html");
+            $("#footer").load("./layout/footer.html");
+            $("#fixed").load("./layout/fixed.html");
+        });
+    </script>
+
+    <script type="module" src="js/main.js"></script>
+    
+</body>
+</html>
